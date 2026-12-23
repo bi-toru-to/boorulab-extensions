@@ -22,14 +22,14 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           path: boorulab-extensions
           persist-credentials: false
       # BooruLab itself: the API these extensions are written for, and its test helpers
       # (tests/fixtures.py, tests/fake_api.py). BOORULAB_REF is the branch or tag they
       # are checked against -- set it to a release tag once BooruLab has one.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: bi-toru-to/boorulab
           ref: ${{ env.BOORULAB_REF }}
@@ -52,7 +52,7 @@ jobs:
   secrets:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           path: boorulab-extensions
           fetch-depth: 0  # every commit of every branch, not only the last
@@ -60,7 +60,7 @@ jobs:
       # BooruLab itself: the API these extensions are written for, and its test helpers
       # (tests/fixtures.py, tests/fake_api.py). BOORULAB_REF is the branch or tag they
       # are checked against -- set it to a release tag once BooruLab has one.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: bi-toru-to/boorulab
           ref: ${{ env.BOORULAB_REF }}
@@ -80,14 +80,14 @@ jobs:
         python: ["3.11", "3.14"]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           path: boorulab-extensions
           persist-credentials: false
       # BooruLab itself: the API these extensions are written for, and its test helpers
       # (tests/fixtures.py, tests/fake_api.py). BOORULAB_REF is the branch or tag they
       # are checked against -- set it to a release tag once BooruLab has one.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: bi-toru-to/boorulab
           ref: ${{ env.BOORULAB_REF }}
@@ -109,14 +109,14 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           path: boorulab-extensions
           persist-credentials: false
       # BooruLab itself: the API these extensions are written for, and its test helpers
       # (tests/fixtures.py, tests/fake_api.py). BOORULAB_REF is the branch or tag they
       # are checked against -- set it to a release tag once BooruLab has one.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: bi-toru-to/boorulab
           ref: ${{ env.BOORULAB_REF }}
