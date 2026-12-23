@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]  # a PEP 639 licence string needs 77
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boorulab-smallest-format"
+version = "1.0.0"
+description = "BooruLab: each image saved in whichever of several formats is smallest."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "bi-toru-to" }]
+requires-python = ">=3.11"
+dependencies = ["boorulab[images]"]  # pyvips: it reads pictures with libvips
+
+[project.urls]
+Repository = "https://github.com/bi-toru-to/boorulab-extensions"
+Documentation = "https://github.com/bi-toru-to/boorulab-extensions/tree/main/smallest_format"
+
+# How BooruLab finds it once installed: `pip install ./smallest_format`.
+[project.entry-points."boorulab.extensions"]
+smallest_format = "smallest_format"
+
+[tool.setuptools]
+packages = ["smallest_format"]
+
+[tool.setuptools.package-data]
+smallest_format = ["locales/*.json"]

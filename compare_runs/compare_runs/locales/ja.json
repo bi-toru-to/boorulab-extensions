@@ -1,0 +1,37 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "no posts are in that part": "その部分には投稿がありません",
+ "{folder} has {n} runs; there is no run {number}": {
+  "other": "{folder} の実行は {n} 回です。実行 {number} はありません"
+ },
+ "Chosen only by run {b}": "実行 {b} だけが選んだもの",
+ "Chosen only by run {a}": "実行 {a} だけが選んだもの",
+ "Chosen by both": "両方が選んだもの",
+ "Landed in run {b} after not landing in run {a}": "実行 {a} では保存されず、実行 {b} で保存されたもの",
+ "Landed in neither": "どちらでも保存されなかったもの",
+ "[runs] Run": "実行",
+ "Started": "開始",
+ "Chose": "選んだ数",
+ "Missing from the site": "サイトになし",
+ "Run {number}, {when}": "実行 {number}（{when}）",
+ "Runs into {folder}": "{folder} への実行",
+ "Each time a save into this folder chose posts. A run that found nothing new left no record.": "このフォルダーへの保存で投稿を選ぶたびに、実行が1回記録されます。新しいものが見つからなかった実行は記録されません。",
+ "Only one run so far: comparing needs two. The next save into this folder that finds posts adds one.": "実行はまだ1回だけです。比較には2回必要です。このフォルダーへの次の保存で投稿が見つかれば、1回追加されます。",
+ "Earlier run": "前の実行",
+ "Later run": "後の実行",
+ "Comparing…": "比較中…",
+ "Put these posts in a post list and search it in the Workbench.": "これらの投稿を投稿リストに入れ、ワークベンチで検索します。",
+ "Search them": "検索する",
+ "Compare runs…": "実行を比較…",
+ "Every run into this folder, and what two of them differ by.": "このフォルダーへのすべての実行と、そのうち2回の違い。",
+ "What two runs into a folder differ by: how many posts only the earlier chose, only the later, both; recovered (landed the second time, not the first), and still missing (landed in neither).": "フォルダーへの2回の実行の違い：前の実行だけ、後の実行だけ、両方が選んだ投稿の数。回復したもの（2回目に保存され、1回目にはされなかった）と、まだないもの（どちらでも保存されなかった）。",
+ "Put one part of a comparison of two runs in a post list, so a search can name it: list:name, -list:name.": "2回の実行の比較の一部を投稿リストに入れ、検索で指定できるようにします：list:name、-list:name。",
+ "Every run into one folder of a ledger, oldest first: when it started, the posts it chose, and how many were saved, already there, failed, missing, never landed.": "記録の1つのフォルダーへのすべての実行（古い順）：開始時刻、選んだ投稿、保存済み・既存・失敗・欠落・未保存の数。",
+ "Compare runs": "実行を比較",
+ "In History, each folder's runs side by side: what each chose and saved, and what two of them differ by.": "履歴で、各フォルダーの実行を並べて表示します。それぞれが選んで保存したものと、2回の違いがわかります。"
+}

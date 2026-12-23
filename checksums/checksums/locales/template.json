@@ -1,0 +1,10 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "{algorithm} of each saved file, into {file}": {},
+ "Checksum file": {},
+ "Write a checksum of every saved file into the folder, as sha256sum does.": {},
+ "The hash: sha256 unless a tool wants another.": {},
+ "Hash": {},
+ "The file written into the save's folder.": {},
+ "A save step: a checksum of every file saved.": {}
+}

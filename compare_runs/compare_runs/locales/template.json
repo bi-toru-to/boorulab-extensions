@@ -1,0 +1,33 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "no posts are in that part": {},
+ "{folder} has {n} runs; there is no run {number}": {
+  "plural": true,
+  "one": "{folder} has {n} run; there is no run {number}"
+ },
+ "Chosen only by run {b}": {},
+ "Chosen only by run {a}": {},
+ "Chosen by both": {},
+ "Landed in run {b} after not landing in run {a}": {},
+ "Landed in neither": {},
+ "[runs] Run": {},
+ "Started": {},
+ "Chose": {},
+ "Missing from the site": {},
+ "Run {number}, {when}": {},
+ "Runs into {folder}": {},
+ "Each time a save into this folder chose posts. A run that found nothing new left no record.": {},
+ "Only one run so far: comparing needs two. The next save into this folder that finds posts adds one.": {},
+ "Earlier run": {},
+ "Later run": {},
+ "Comparing…": {},
+ "Put these posts in a post list and search it in the Workbench.": {},
+ "Search them": {},
+ "Compare runs…": {},
+ "Every run into this folder, and what two of them differ by.": {},
+ "What two runs into a folder differ by: how many posts only the earlier chose, only the later, both; recovered (landed the second time, not the first), and still missing (landed in neither).": {},
+ "Put one part of a comparison of two runs in a post list, so a search can name it: list:name, -list:name.": {},
+ "Every run into one folder of a ledger, oldest first: when it started, the posts it chose, and how many were saved, already there, failed, missing, never landed.": {},
+ "Compare runs": {},
+ "In History, each folder's runs side by side: what each chose and saved, and what two of them differ by.": {}
+}

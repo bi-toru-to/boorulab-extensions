@@ -1,0 +1,14 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Smallest of several formats": "多种格式中最小的",
+ "Write each image in every format named and keep the smallest file.": "把每张图片写成所列的每种格式，保留最小的文件。",
+ "The formats tried; the smallest is kept.": "要尝试的格式；保留最小的。",
+ "Formats tried": "尝试的格式",
+ "WebP losslessly, as PNG is; JPEG is never lossless, and loses transparency.": "以无损方式写 WebP，与 PNG 一样；JPEG 从来不是无损的，还会失去透明度。",
+ "Saves each image in whichever format is smallest.": "以最小的格式保存每张图片。"
+}

@@ -1,0 +1,16 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Drop implied tags reads the database's tag implications; there is no database here": "Шаг «Убрать подразумеваемые теги» читает импликации тегов из базы; здесь базы нет",
+ "Drop implied tags": "Убрать подразумеваемые теги",
+ "Leave out every tag that another tag of the same post implies, following chains (red_fox implies fox, which implies canine): the file keeps the most specific tags.": "Исключить каждый тег, который подразумевается другим тегом того же поста, проходя по цепочкам (red_fox подразумевает fox, а тот — canine): в файле остаются самые точные теги.",
+ "By the site's status: active ones, unless you want pending ones too.": "По статусу на сайте: только действующие, если не нужны и ожидающие.",
+ "Implications that count": "Учитываемые импликации",
+ "red_fox implies fox, which implies canine: drop both. Off, only what a tag implies directly.": "red_fox подразумевает fox, а тот — canine: убрать оба. Если выключено — только то, что тег подразумевает напрямую.",
+ "Follow chains": "Проходить по цепочкам",
+ "A tag-file step: tags another tag of the post implies are left out.": "Шаг файлов тегов: теги, которые подразумеваются другими тегами поста, исключаются."
+}

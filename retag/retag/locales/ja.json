@@ -1,0 +1,29 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "the folder {folder} is not there": "フォルダー {folder} がありません",
+ "Rewrite the tag files in {folder}": "{folder} のタグファイルを書き直す",
+ "The first posts' tag files, now and after": "最初の数件のタグファイル（現在と書き直し後）",
+ "(empty)": "（空）",
+ "Rewriting the tag files in {folder}. Progress shows in Jobs.": "{folder} のタグファイルを書き直しています。進捗は「ジョブ」に表示されます。",
+ "Each post saved into this folder gets its tag file written again, as set here; tag files already so are left alone. No picture is touched, and nothing is fetched.": "このフォルダーに保存された各投稿のタグファイルを、ここでの設定どおりに書き直します。すでにそのとおりのタグファイルはそのままです。画像には手を加えず、何も取得しません。",
+ "It starts as the Save dialog was last set.": "最初は、保存ダイアログで最後に使った設定になっています。",
+ "Rewrite": "書き直す",
+ "{n} tag files written, {unchanged} already so.": {
+  "other": "タグファイルを {n} 件書き込みました。{unchanged} 件はすでにそのとおりでした。"
+ },
+ "{n} files in the folder are no post it knows, such as {example}.": {
+  "other": "フォルダー内の {n} 件のファイルは、記録にある投稿と一致しませんでした（例：{example}）。"
+ },
+ "{file} still has the old tags: hand the folder off again with {file} ticked to renew it.": "{file} には古いタグが残っています。更新するには、{file} を選んでフォルダーをもう一度引き渡してください。",
+ "Rewrite tag files…": "タグファイルを書き直す…",
+ "Write this folder's tag files again, another way, without fetching anything.": "何も取得せずに、このフォルダーのタグファイルを別の形で書き直します。",
+ "Write the tag files of one saved folder again, as the options say: each post the folder's record knows, found by its file's content or name, gets its tag file beside it; those already as asked are left alone. No picture is touched.": "保存済みフォルダー1つのタグファイルを、オプションどおりに書き直します。フォルダーの記録にある各投稿を、ファイルの内容か名前で見つけ、その横にタグファイルを書きます。すでにそのとおりのものはそのままです。画像には手を加えません。",
+ "The first few posts of a saved folder: each one's tag file as it is now, and as these options would write it. Nothing is written.": "保存済みフォルダーの最初の数件の投稿：それぞれのタグファイルの現在の内容と、このオプションで書いた場合の内容。何も書き込みません。",
+ "Rewrite tag files": "タグファイルの書き直し",
+ "Write a saved folder's tag files again, another way, without fetching anything.": "何も取得せずに、保存済みフォルダーのタグファイルを別の形で書き直します。"
+}

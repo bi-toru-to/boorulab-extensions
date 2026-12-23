@@ -1,0 +1,13 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Keep only these tags": "只保留这些标签",
+ "Write only the tags named here; the post's other tags are left out. Tags a pipeline adds before or after the post's own are kept.": "只写入这里列出的标签；帖子的其他标签都不写。处理流程在前后添加的标签会保留。",
+ "The tags written, by name; every other tag of the post is left out. * matches any run of characters.": "要写入的标签名称；帖子的其他标签都不写。* 匹配任意一串字符。",
+ "Tags kept": "保留的标签",
+ "A tag-file step: only the tags named are written.": "标签文件步骤：只写入指定的标签。"
+}

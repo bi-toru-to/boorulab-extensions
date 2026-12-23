@@ -1,0 +1,22 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "one post per pool, {which}": "プールごとに1件の投稿（{which}）",
+ "its first page": "最初のページ",
+ "its best by {by}": "{by} が最も高いもの",
+ "one post per pool, {which}; posts in no pool left out": "プールごとに1件の投稿（{which}）。どのプールにもない投稿は除外",
+ "pick one of {picks}, not {pick!r}": "{picks} のいずれかを選んでください（「{pick}」は使えません）",
+ "posts in no pool are kept or dropped, not {value!r}": "どのプールにもない投稿は keep（残す）か drop（除外）です（「{value}」は使えません）",
+ "one post per pool needs a database with pools": "「プールごとに1件」には、プールのあるデータベースが必要です",
+ "One post per pool": "プールごとに1件",
+ "Each pool among the results shows as one post: its first page there, or its best.": "結果に含まれる各プールを1件の投稿として表示します。結果内の最初のページか、最も良いものです。",
+ "Which post": "どの投稿か",
+ "first: the pool's earliest page among the results; or its best by score, favourites, date, id or file size.": "first：結果に含まれるプールの最初のページ。またはスコア、お気に入り数、日付、ID、ファイルサイズで最も良いもの。",
+ "Posts in no pool": "どのプールにもない投稿",
+ "Kept as they are, unless dropped.": "除外しない限り、そのまま残ります。",
+ "A search step: each pool among the results shows as one post.": "検索のステップ：結果に含まれる各プールを1件の投稿として表示します。"
+}

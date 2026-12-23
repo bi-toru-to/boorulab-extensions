@@ -1,0 +1,47 @@
+# The extensions' checks, run from this folder. Each extension is a package of its own,
+# with its own pyproject.toml; this file holds only what they share: the test, lint and
+# type-check settings, which follow BooruLab's.
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+norecursedirs = [".*", "__pycache__"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "N", "ANN", "S", "C901"]
+ignore = ["ANN401"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 15
+
+[tool.ruff.lint.per-file-ignores]
+"*/tests/**" = ["ANN", "S"]
+"tests/**" = ["ANN", "S"]
+"conftest.py" = ["ANN"]
+
+[tool.mypy]
+python_version = "3.11"
+# Each extension's package; not tests.
+files = [
+    "checksums/checksums",
+    "compare_runs/compare_runs",
+    "drop_implied/drop_implied",
+    "export_as/export_as",
+    "keep_only/keep_only",
+    "minigame/minigame",
+    "one_per_pool/one_per_pool",
+    "other_names/other_names",
+    "retag/retag",
+    "similar_images/similar_images",
+    "smallest_format/smallest_format",
+    "trainer_handoff/trainer_handoff",
+    "video_advanced/video_advanced",
+    "video_ffmpeg/video_ffmpeg",
+]
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true

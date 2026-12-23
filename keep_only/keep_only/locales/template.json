@@ -1,0 +1,8 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "Keep only these tags": {},
+ "Write only the tags named here; the post's other tags are left out. Tags a pipeline adds before or after the post's own are kept.": {},
+ "The tags written, by name; every other tag of the post is left out. * matches any run of characters.": {},
+ "Tags kept": {},
+ "A tag-file step: only the tags named are written.": {}
+}

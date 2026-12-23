@@ -1,0 +1,27 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "no export format {name!r}; one of {names}": {},
+ "{name!r} cannot be a file's name": {},
+ "the folder {folder} is not there": {},
+ "{file} is there already; choose another name, or replace it": {},
+ "Export as {file}": {},
+ "write the posts": {},
+ "The posts the search selects": {},
+ "The whole database": {},
+ "Exporting into {folder}. Progress shows in Jobs.": {},
+ "Export": {},
+ "The format's ending is added if the name lacks it.": {},
+ "Export as": {},
+ "{n} posts exported to {file} ({size}).": {
+  "plural": true,
+  "one": "{n} post exported to {file} ({size})."
+ },
+ "Export as…": {},
+ "Export the posts the search selects, or the whole database, as an SQLite file or another format.": {},
+ "Export the posts the query selects, or the whole database, with their tags and pools, as one file in one of the formats export_formats lists.": {},
+ "The formats File > Export as… offers: each one's name, label, help and suffix.": {},
+ "The formats File > Export as… can write.": {},
+ "SQLite database": {},
+ "One file any SQL tool opens: posts, tags, the tags of each post, pools and what was exported, indexed for joins.": {},
+ "Export the posts a search selects, or a whole database, as an SQLite file, or in any format another extension adds.": {}
+}

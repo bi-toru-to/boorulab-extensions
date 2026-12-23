@@ -1,0 +1,44 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "looks like {what}": "看起来像 {what}",
+ "alike within {n} bits": "相差不超过 {n} 位",
+ "no saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures": "尚无已计算哈希的已保存图片：请在“来源”中右键单击数据库，选择“为已保存的图片计算哈希”",
+ "give a post id, or hash: and 16 hex digits, not {value!r}": "请提供帖子 ID，或 hash: 加 16 位十六进制数字，而不是 {value!r}",
+ "post {id} has no saved picture that is hashed: save it, then hash the saved pictures again": "帖子 {id} 没有已计算哈希的已保存图片：请先保存，再重新为已保存的图片计算哈希",
+ "Hash saved pictures": "为已保存的图片计算哈希",
+ "there is no file at {path}": "{path} 处没有文件",
+ "{name} could not be read as a picture": "无法将 {name} 读取为图片",
+ "hash the pictures": "计算图片哈希",
+ "Hashing the saved pictures. Progress shows in Jobs.": "正在为已保存的图片计算哈希。进度显示在“任务”中。",
+ "{n} saved pictures hashed, of {posts} posts, in {folders} folders.": {
+  "other": "已为 {folders} 个文件夹中 {posts} 个帖子的 {n} 张已保存图片计算哈希。"
+ },
+ "{n} could not be read, such as {example}.": {
+  "other": "{n} 个无法读取，例如 {example}。"
+ },
+ "Picture file": "图片文件",
+ "e.g. C:\\Pictures\\found.jpg": "例如 C:\\Pictures\\found.jpg",
+ "The saved posts whose pictures look like this one, a file from anywhere. Only saved pictures that were hashed are searched.": "图片与此图（任意位置的文件）相似的已保存帖子。只搜索已计算哈希的已保存图片。",
+ "Find": "查找",
+ "Find posts like a picture": "查找与图片相似的帖子",
+ "No saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures.": "尚无已计算哈希的已保存图片：请在“来源”中右键单击数据库，选择“为已保存的图片计算哈希”。",
+ "Find similar saved pictures": "查找相似的已保存图片",
+ "Read every picture this database's saves put in their folders, so a search can ask what looks like one.": "读取此数据库的保存操作放入文件夹的所有图片，以便搜索相似图片。",
+ "Find posts like a picture…": "查找与图片相似的帖子…",
+ "The saved posts whose pictures look like a file from anywhere.": "图片与任意位置的文件相似的已保存帖子。",
+ "Looks like": "看起来像",
+ "Saved posts whose pictures look like this post's (its id), or a picture's (hash: and its 16 hex digits). Needs the saved pictures hashed.": "图片与此帖子（其 ID）或某张图片（hash: 加 16 位十六进制数字）相似的已保存帖子。需要先为已保存的图片计算哈希。",
+ "Alike within": "相似范围",
+ "For Looks like: at most this many of the hashes' 64 bits apart. 0 is the same picture resized or saved again; 10 if not set.": "用于“看起来像”：哈希的 64 位中最多相差这么多位。0 表示仅缩放或重新保存的同一图片；未设置时为 10。",
+ "A picture's hash, as similar_to takes it: hash: and 16 hex digits.": "图片的哈希，采用 similar_to 接受的形式：hash: 加 16 位十六进制数字。",
+ "The hash of a post's saved picture, as similar_to takes it: hash: and 16 hex digits.": "帖子已保存图片的哈希，采用 similar_to 接受的形式：hash: 加 16 位十六进制数字。",
+ "Hash every picture this database's saves put in their folders, each with its post, so a search can ask what looks like one; pictures hashed before and unchanged are kept.": "为此数据库的保存操作放入文件夹的每张图片计算哈希（连同其帖子），以便搜索相似图片；之前已计算且未改变的图片保持不变。",
+ "How many saved pictures, of how many posts, are hashed (0 before the first time).": "已计算哈希的已保存图片数及其帖子数（首次之前为 0）。",
+ "Similar pictures": "相似图片",
+ "Search for the saved posts whose pictures look like a post's, or a file's.": "搜索图片与某帖子或某文件相似的已保存帖子。"
+}

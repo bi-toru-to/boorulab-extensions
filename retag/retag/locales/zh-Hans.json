@@ -1,0 +1,29 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "the folder {folder} is not there": "文件夹 {folder} 不存在",
+ "Rewrite the tag files in {folder}": "重写 {folder} 中的标签文件",
+ "The first posts' tag files, now and after": "前几个帖子的标签文件：现在与重写后",
+ "(empty)": "（空）",
+ "Rewriting the tag files in {folder}. Progress shows in Jobs.": "正在重写 {folder} 中的标签文件。进度显示在“任务”中。",
+ "Each post saved into this folder gets its tag file written again, as set here; tag files already so are left alone. No picture is touched, and nothing is fetched.": "保存到此文件夹的每个帖子，其标签文件都会按此处的设置重写；已经符合的标签文件保持不变。不会改动任何图片，也不会获取任何内容。",
+ "It starts as the Save dialog was last set.": "初始设置与保存对话框上次的设置相同。",
+ "Rewrite": "重写",
+ "{n} tag files written, {unchanged} already so.": {
+  "other": "已写入 {n} 个标签文件，{unchanged} 个已经符合。"
+ },
+ "{n} files in the folder are no post it knows, such as {example}.": {
+  "other": "文件夹中有 {n} 个文件不对应记录中的任何帖子，例如 {example}。"
+ },
+ "{file} still has the old tags: hand the folder off again with {file} ticked to renew it.": "{file} 中仍是旧标签：请勾选 {file} 并再次移交该文件夹以更新它。",
+ "Rewrite tag files…": "重写标签文件…",
+ "Write this folder's tag files again, another way, without fetching anything.": "不获取任何内容，以另一种方式重写此文件夹的标签文件。",
+ "Write the tag files of one saved folder again, as the options say: each post the folder's record knows, found by its file's content or name, gets its tag file beside it; those already as asked are left alone. No picture is touched.": "按选项重写一个已保存文件夹的标签文件：文件夹记录中的每个帖子，按文件内容或名称找到后，在其旁边写入标签文件；已经符合的保持不变。不会改动任何图片。",
+ "The first few posts of a saved folder: each one's tag file as it is now, and as these options would write it. Nothing is written.": "已保存文件夹的前几个帖子：各自的标签文件现在的内容，以及按这些选项会写成的内容。不会写入任何文件。",
+ "Rewrite tag files": "重写标签文件",
+ "Write a saved folder's tag files again, another way, without fetching anything.": "不获取任何内容，以另一种方式重写已保存文件夹的标签文件。"
+}

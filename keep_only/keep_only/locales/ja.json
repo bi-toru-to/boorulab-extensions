@@ -1,0 +1,13 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Keep only these tags": "これらのタグだけを残す",
+ "Write only the tags named here; the post's other tags are left out. Tags a pipeline adds before or after the post's own are kept.": "ここで指定したタグだけを書き込み、投稿のほかのタグは除外します。処理で前後に追加したタグは残ります。",
+ "The tags written, by name; every other tag of the post is left out. * matches any run of characters.": "書き込むタグの名前。投稿のほかのタグはすべて除外されます。* は任意の文字の並びに一致します。",
+ "Tags kept": "残すタグ",
+ "A tag-file step: only the tags named are written.": "タグファイルのステップ：指定したタグだけを書き込みます。"
+}

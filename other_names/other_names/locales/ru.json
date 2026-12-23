@@ -1,0 +1,12 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Tags by their other names": "Теги по другим названиям",
+ "The search box finds a tag by its names in other languages and spellings: 初音ミク finds hatsune_miku.": "Поле поиска находит тег по его названиям на других языках и в других написаниях: 初音ミク находит hatsune_miku.",
+ "Tags by their other names: in other languages, scripts and spellings, as the site's wiki pages and artists list them.": "Теги по другим названиям: на других языках, в других системах письма и написаниях, как их перечисляют вики-страницы и списки художников сайта.",
+ "Also called {other}": "Также называется «{other}»"
+}

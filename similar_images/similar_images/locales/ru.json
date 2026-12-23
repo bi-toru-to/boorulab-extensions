@@ -1,0 +1,50 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "looks like {what}": "похоже на {what}",
+ "alike within {n} bits": "сходство в пределах {n} бит",
+ "no saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures": "хешей сохранённых изображений пока нет: в «Источниках» щёлкните базу данных правой кнопкой и выберите «Вычислить хеши сохранённых изображений»",
+ "give a post id, or hash: and 16 hex digits, not {value!r}": "укажите id поста или hash: и 16 шестнадцатеричных цифр, а не {value!r}",
+ "post {id} has no saved picture that is hashed: save it, then hash the saved pictures again": "у поста {id} нет сохранённого изображения с хешем: сохраните его, затем снова вычислите хеши сохранённых изображений",
+ "Hash saved pictures": "Вычислить хеши сохранённых изображений",
+ "there is no file at {path}": "по пути {path} нет файла",
+ "{name} could not be read as a picture": "{name} не удалось прочитать как изображение",
+ "hash the pictures": "вычисление хешей изображений",
+ "Hashing the saved pictures. Progress shows in Jobs.": "Вычисляются хеши сохранённых изображений. Ход работы — в «Заданиях».",
+ "{n} saved pictures hashed, of {posts} posts, in {folders} folders.": {
+  "one": "Хеш вычислен для {n} сохранённого изображения ({posts} постов, папок: {folders}).",
+  "few": "Хеши вычислены для {n} сохранённых изображений ({posts} постов, папок: {folders}).",
+  "many": "Хеши вычислены для {n} сохранённых изображений ({posts} постов, папок: {folders}).",
+  "other": "Хеши вычислены для {n} сохранённого изображения ({posts} постов, папок: {folders})."
+ },
+ "{n} could not be read, such as {example}.": {
+  "one": "{n} не удалось прочитать, например {example}.",
+  "few": "{n} не удалось прочитать, например {example}.",
+  "many": "{n} не удалось прочитать, например {example}.",
+  "other": "{n} не удалось прочитать, например {example}."
+ },
+ "Picture file": "Файл изображения",
+ "e.g. C:\\Pictures\\found.jpg": "например, C:\\Pictures\\found.jpg",
+ "The saved posts whose pictures look like this one, a file from anywhere. Only saved pictures that were hashed are searched.": "Сохранённые посты, чьи изображения похожи на это — файл откуда угодно. Ищется только среди сохранённых изображений с хешами.",
+ "Find": "Найти",
+ "Find posts like a picture": "Найти посты, похожие на изображение",
+ "No saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures.": "Хешей сохранённых изображений пока нет: в «Источниках» щёлкните базу данных правой кнопкой и выберите «Вычислить хеши сохранённых изображений».",
+ "Find similar saved pictures": "Найти похожие сохранённые изображения",
+ "Read every picture this database's saves put in their folders, so a search can ask what looks like one.": "Прочитать все изображения, которые сохранения этой базы положили в свои папки, чтобы поиск мог находить похожие.",
+ "Find posts like a picture…": "Найти посты, похожие на изображение…",
+ "The saved posts whose pictures look like a file from anywhere.": "Сохранённые посты, чьи изображения похожи на файл откуда угодно.",
+ "Looks like": "Похоже на",
+ "Saved posts whose pictures look like this post's (its id), or a picture's (hash: and its 16 hex digits). Needs the saved pictures hashed.": "Сохранённые посты, чьи изображения похожи на изображение этого поста (его id) или на картинку (hash: и 16 шестнадцатеричных цифр). Нужны хеши сохранённых изображений.",
+ "Alike within": "Сходство в пределах",
+ "For Looks like: at most this many of the hashes' 64 bits apart. 0 is the same picture resized or saved again; 10 if not set.": "Для «Похоже на»: хеши различаются не более чем этим числом из 64 бит. 0 — то же изображение, уменьшенное или пересохранённое; 10, если не задано.",
+ "A picture's hash, as similar_to takes it: hash: and 16 hex digits.": "Хеш изображения в том виде, в каком его принимает similar_to: hash: и 16 шестнадцатеричных цифр.",
+ "The hash of a post's saved picture, as similar_to takes it: hash: and 16 hex digits.": "Хеш сохранённого изображения поста в том виде, в каком его принимает similar_to: hash: и 16 шестнадцатеричных цифр.",
+ "Hash every picture this database's saves put in their folders, each with its post, so a search can ask what looks like one; pictures hashed before and unchanged are kept.": "Вычислить хеши всех изображений, которые сохранения этой базы положили в свои папки, вместе с их постами, чтобы поиск мог находить похожие; уже посчитанные и неизменённые сохраняются.",
+ "How many saved pictures, of how many posts, are hashed (0 before the first time).": "Сколько сохранённых изображений и скольких постов имеют хеши (0 до первого раза).",
+ "Similar pictures": "Похожие изображения",
+ "Search for the saved posts whose pictures look like a post's, or a file's.": "Поиск сохранённых постов, чьи изображения похожи на изображение поста или файла."
+}

@@ -1,0 +1,20 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Videos, with FFmpeg": "動画（FFmpeg）",
+ "Resize webm and mp4 videos with FFmpeg: the shorter side at most the save's own limit, never enlarged, in the same format.": "webm と mp4 の動画を FFmpeg でリサイズします。短い辺は保存の上限まで、拡大はせず、形式は同じままです。",
+ "Lower is better and larger. Around 23 to 32 is usual.": "低いほど高画質でサイズが大きくなります。23〜32 程度が一般的です。",
+ "Quality (CRF)": "画質（CRF）",
+ "For mp4: slower makes a smaller file.": "mp4 の場合：遅いほどファイルが小さくなります。",
+ "Speed (mp4)": "速度（mp4）",
+ "Encode every video again, even with no size limit, to shrink them by quality alone.": "サイズ上限がなくても、すべての動画を再エンコードします。画質だけで小さくするためです。",
+ "Encode every video": "すべての動画をエンコード",
+ "Keep the sound.": "音声を残します。",
+ "Keep the sound": "音声を残す",
+ "Resizes webm and mp4 videos with FFmpeg.": "webm と mp4 の動画を FFmpeg でリサイズします。",
+ "FFmpeg was not found: install it, and {how}": "FFmpeg が見つかりません。インストールして、{how}"
+}

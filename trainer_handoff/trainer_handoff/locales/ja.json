@@ -1,0 +1,130 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "files for {trainers}, for {family}": "{trainers} 用のファイル（{family}）",
+ "Made by BooruLab. Each picture or video here has a caption file of the same name; the files below point a trainer at them.": "BooruLab が作成しました。ここにある画像や動画にはそれぞれ同じ名前のキャプションファイルがあり、以下のファイルがトレーナーにそれらの場所を伝えます。",
+ "a trainer reads each file's caption: turn on tag files for this save": "トレーナーは各ファイルのキャプションを読みます。この保存でタグファイルをオンにしてください",
+ "the folder {folder} is not there": "フォルダー {folder} がありません",
+ "Hand-off to a trainer": "トレーナーへの引き渡し",
+ "Files": "ファイル",
+ "The model family": "モデルの系統",
+ "size: {px} pixels square, or the same area in other shapes": "サイズ：{px} ピクセル四方、または同じ面積の別の形",
+ "In the folder": "フォルダーの中身",
+ "{n} pictures": {
+  "other": "画像 {n} 枚"
+ },
+ "{n} videos": {
+  "other": "動画 {n} 本"
+ },
+ "videos cut to {frames} frames": "動画は {frames} フレームに切り出されます",
+ "captions: booru tags work as they are": "キャプション：booru のタグがそのまま使えます",
+ "captions: its text encoder reads sentences; tags work too, but sentences describe better": "キャプション：テキストエンコーダーは文章を読みます。タグでも使えますが、文章のほうがよく伝わります",
+ "known to train it: {trainers}": "学習に対応しているもの：{trainers}",
+ "{n} files are left out, so that none is trained twice: they are there only in the size not listed, full or resized": {
+  "other": "{n} 件のファイルは、二重に学習されないように除外しました：記載していない方のサイズ（元のサイズまたはリサイズ済み）にしかありません"
+ },
+ "{n} files have no resized copy, so the full-size files are listed, not the resized ones": {
+  "other": "{n} 件のファイルにリサイズ済みのコピーがないため、リサイズ済みではなく元のサイズのファイルを記載しています"
+ },
+ "it reads subfolders too, and would train {n} files twice, full size and resized: move one of the two out of the folder first": {
+  "other": "サブフォルダも読むため、{n} 件のファイルが元のサイズとリサイズ済みの両方で 2 回学習されます。先にどちらか一方をフォルダの外へ移してください"
+ },
+ "{n} captions have underscores; for a model reading sentences, write tag files with spaces": {
+  "other": "{n} 件のキャプションにアンダースコアがあります。文章を読むモデルには、スペースでタグファイルを書いてください"
+ },
+ "this family is for pictures: its trainers pass the videos over": "この系統は画像用です。トレーナーは動画を読み飛ばします",
+ "it takes pictures only: the videos are left out of it": "画像のみ対応：動画は含まれません",
+ "Pictures, tag-trained models": "画像：タグで学習したモデル",
+ "Pictures, models reading sentences": "画像：文章を読むモデル",
+ "Videos, Wan": "動画：Wan",
+ "Videos, LTX": "動画：LTX",
+ "Videos, HunyuanVideo": "動画：HunyuanVideo",
+ "Videos, another model": "動画：その他のモデル",
+ "its datasets: list goes in the job's config, under process": "その datasets: のリストを、ジョブ設定の process の下に入れます",
+ "A metadata.jsonl (Hugging Face image folder)": "metadata.jsonl（Hugging Face の画像フォルダー形式）",
+ "a folder dataset read by Hugging Face datasets, diffusers' scripts and others": "Hugging Face datasets や diffusers のスクリプトなどが読むフォルダー形式のデータセット",
+ "{n} files have no caption file.": {
+  "other": "{n} 件のファイルにキャプションファイルがありません。"
+ },
+ "Written into {folder}: {files}.": "{folder} に書き込みました：{files}。",
+ "Writes the files training tools read into this folder, beside its pictures and their caption files, and HANDOFF.md saying which is for which tool. Nothing is trained or sent anywhere.": "学習ツールが読むファイルを、このフォルダーの画像とキャプションファイルの横に書き込み、どれがどのツール用かを HANDOFF.md に記します。学習も送信も一切行いません。",
+ "Hand off {folder} to a trainer": "{folder} をトレーナーに引き渡す",
+ "Hand off to a trainer…": "トレーナーに引き渡す…",
+ "Write the files training tools read into this folder.": "学習ツールが読むファイルをこのフォルダーに書き込みます。",
+ "Hand off to a trainer": "トレーナーに引き渡す",
+ "Write the files training tools read beside the saved pictures and videos, and HANDOFF.md saying which is for which tool.": "学習ツールが読むファイルを保存した画像や動画の横に書き込み、どれがどのツール用かを HANDOFF.md に記します。",
+ "What the model is like: its size, its videos' frame counts and rate, and whether it reads tags or sentences.": "モデルの性質：サイズ、動画のフレーム数とフレームレート、タグと文章のどちらを読むか。",
+ "Model family": "モデルの系統",
+ "Files for": "ファイルの対象",
+ "ostris ai-toolkit": "ostris ai-toolkit",
+ "diffusion-pipe": "diffusion-pipe",
+ "kohya-ss sd-scripts": "kohya-ss sd-scripts",
+ "kohya-ss musubi-tuner": "kohya-ss musubi-tuner",
+ "SimpleTuner": "SimpleTuner",
+ "The side of the square whose area each picture is trained at. Empty: the family's.": "各画像を学習する面積を、正方形の一辺で表したもの。空欄なら系統の値。",
+ "Frame counts": "フレーム数",
+ "How many times each file is seen in a pass.": "1 周の中で各ファイルを使う回数。",
+ "Repeats": "繰り返し",
+ "Write the files training tools read into a saved folder, and HANDOFF.md.": "学習ツールが読むファイルと HANDOFF.md を、保存したフォルダーに書き込みます。",
+ "Writes the files training tools read beside a saved folder: kohya-ss, musubi-tuner, diffusion-pipe, ai-toolkit, SimpleTuner.": "学習ツールが読むファイルを保存したフォルダーの横に書き込みます：kohya-ss、musubi-tuner、diffusion-pipe、ai-toolkit、SimpleTuner。",
+ "(the family's)": "（系統の値）",
+ "it is not known to train this family": "この系統を学習できるかは確認されていません",
+ "it does not read {kinds} files: {n} are left out": {
+  "other": "{kinds} ファイルは読み込みません：{n} 件を除外しました"
+ },
+ "it stops at an empty caption file: write something in it, or take it out": "空のキャプションファイルがあると停止します。何か書き込むか、取り除いてください",
+ "it shuffles tags by splitting at commas, so yours stay in order": "カンマで区切ってタグを並べ替えるため、このフォルダーのタグは元の順のままです",
+ "it stops at a video without a caption file": "キャプションファイルのない動画があると停止します",
+ "{n} files have no caption file: diffusion-pipe passes them over, musubi-tuner too if they are pictures, and the others train them with an empty caption": {
+  "other": "{n} 件のファイルにキャプションファイルがありません。diffusion-pipe はスキップし、画像なら musubi-tuner もスキップします。ほかのツールは空のキャプションで学習します"
+ },
+ "{n} caption files are empty": {
+  "other": "{n} 件のキャプションファイルが空です"
+ },
+ "{n} caption files are not UTF-8, and most trainers stop at such a file: save them again as UTF-8 first ({files})": {
+  "other": "{n} 件のキャプションファイルが UTF-8 ではありません。ほとんどの学習ツールはそこで停止するため、先に UTF-8 で保存し直してください（{files}）"
+ },
+ "{n} caption files are empty.": {
+  "other": "{n} 件のキャプションファイルが空です。"
+ },
+ "{n} caption files are not UTF-8: HANDOFF.md names them.": {
+  "other": "{n} 件のキャプションファイルが UTF-8 ではありません。ファイル名は HANDOFF.md にあります。"
+ },
+ "it takes a video's frames as they are: give videos {fps} frames a second first, or add source_fps, the rate they have, to its file": "動画のフレームをそのまま使います。先に動画を毎秒 {fps} フレームにするか、動画のフレームレートを source_fps としてこのファイルに書き足してください",
+ "it brings videos to the model's frame rate itself": "動画をモデルのフレームレートに自動で合わせます",
+ "videos at {fps} frames a second": "動画は毎秒 {fps} フレーム",
+ "it spreads {frames} frames over the whole of each video, so a long one plays faster: cut videos short first": "各動画の全体から {frames} フレームを均等に取るため、長い動画は速く再生されます。先に動画を短く切ってください",
+ "it leaves out videos shorter than {frames} frames": "{frames} フレームより短い動画は除外されます",
+ "The tools a file is written for; each is small. None ticked: those known to train the family.": "ファイルを書き出すツール。どれも小さなファイルです。何も選ばなければ、この系統を学習できるとわかっているツールになります。",
+ "What videos are cut to, each rounded down to a count the family allows. Empty: the family's.": "動画を切り出すフレーム数。それぞれ、系統で使える数に切り下げられます。空欄なら系統の値。",
+ "How many tags at the start of each caption stay there where a tool shuffles tags: a word of your own before them, such as a style's name. ai-toolkit can keep none, so it shuffles only at 0.": "ツールがタグを並べ替えるとき、各キャプションの先頭で位置を保つタグの数。画風の名前など、タグの前に付けた自分の言葉のためのものです。ai-toolkit は位置を保てないため、0 のときだけ並べ替えます。",
+ "First tags kept in place": "位置を保つ先頭のタグ数",
+ "(none: those known to train the family)": "（なし：この系統を学習できるとわかっているもの）",
+ "from an earlier hand-off, not renewed: {files}": "以前の引き渡しのもので、更新されていません：{files}",
+ "it shuffles the tags at every step, and so stops if started with --cache_text_encoder_outputs: leave that out, or write shuffle_caption = false in its file": "ステップごとにタグを並べ替えるため、--cache_text_encoder_outputs を付けて起動すると停止します。付けずに起動するか、このファイルに shuffle_caption = false と書いてください",
+ "nothing in this folder is for it: its file lists no picture or video": "このフォルダーにはこのツール用のものがなく、ファイルには画像も動画も記載されていません",
+ "on Windows it runs in WSL 2, so the paths are as they are there: /mnt/c/…": "Windows では WSL 2 の中で動くため、パスはそこでの書き方（/mnt/c/…）にしてあります",
+ "it reads subfolders too, so it would train what is in {folders}: move that out of the folder first": "サブフォルダーも読むため、{folders} の中身も学習されます。先にフォルダーの外へ移してください",
+ "for SD 1.5 and SDXL it reads the first 75 tokens of a caption, about 20 tags, and {n} captions are longer: start it with --max_token_length 225": {
+  "other": "SD 1.5 と SDXL では、キャプションの最初の 75 トークン（タグ約 20 個）しか読まれません。{n} 件のキャプションはそれより長いため、--max_token_length 225 を付けて起動してください"
+ },
+ "for SD 1.5, hand the folder off again with the size 512: it was made at that": "SD 1.5 の場合は、サイズを 512 にしてもう一度引き渡してください。このモデルはそのサイズで作られています",
+ "left out: {folders}, with only files of the same names as those listed, such as masks or a backup": "除外：{folders}。記載したものと同じ名前のファイルしかありません（マスクやバックアップなど）",
+ "{n} captions have backslashes before parentheses, which a trainer reads as part of the tag: write the tag files with no escaping": {
+  "other": "{n} 件のキャプションで括弧の前にバックスラッシュがあり、トレーナーはそれをタグの一部として読みます。エスケープなしでタグファイルを書いてください"
+ },
+ "{n} captions have tags about the file, such as highres or commentary, which teach nothing of the picture: write the tag files with \"Only what the picture shows\" on": {
+  "other": "{n} 件のキャプションに、highres や commentary など、絵ではなくファイルについてのタグがあり、絵については何も教えません。「絵に描かれているものだけ」をオンにしてタグファイルを書いてください"
+ },
+ "dataset = {file} in the run's own config": "実行用の設定ファイルに dataset = {file}",
+ "Nothing in the folder is for this model family: choose another, such as a video one for videos.": "フォルダーにこのモデルの系統用のものがありません。動画なら動画用の系統など、別の系統を選んでください。",
+ "{n} folders in it are left out: HANDOFF.md names them.": {
+  "other": "中の {n} 個のフォルダーを除外しました。名前は HANDOFF.md にあります。"
+ },
+ "Pictures, tag-trained models: SDXL, Illustrious, NoobAI, Anima, SD 1.5": "画像：タグで学習したモデル：SDXL、Illustrious、NoobAI、Anima、SD 1.5",
+ "Pictures, models reading sentences: FLUX.1, FLUX.2, Krea, Chroma, Qwen-Image, Z-Image, HiDream": "画像：文章を読むモデル：FLUX.1、FLUX.2、Krea、Chroma、Qwen-Image、Z-Image、HiDream"
+}

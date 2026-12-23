@@ -1,0 +1,40 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "no posts are in that part": "в этой части нет постов",
+ "{folder} has {n} runs; there is no run {number}": {
+  "one": "у {folder} {n} запуск; запуска {number} нет",
+  "few": "у {folder} {n} запуска; запуска {number} нет",
+  "many": "у {folder} {n} запусков; запуска {number} нет",
+  "other": "у {folder} {n} запуска; запуска {number} нет"
+ },
+ "Chosen only by run {b}": "Выбраны только в запуске {b}",
+ "Chosen only by run {a}": "Выбраны только в запуске {a}",
+ "Chosen by both": "Выбраны в обоих",
+ "Landed in run {b} after not landing in run {a}": "Сохранились в запуске {b}, но не в запуске {a}",
+ "Landed in neither": "Не сохранились ни разу",
+ "[runs] Run": "Запуск",
+ "Started": "Начало",
+ "Chose": "Выбрано",
+ "Missing from the site": "Нет на сайте",
+ "Run {number}, {when}": "Запуск {number}, {when}",
+ "Runs into {folder}": "Запуски в {folder}",
+ "Each time a save into this folder chose posts. A run that found nothing new left no record.": "Каждый раз, когда сохранение в эту папку выбирало посты. Запуск, не нашедший ничего нового, не оставил записи.",
+ "Only one run so far: comparing needs two. The next save into this folder that finds posts adds one.": "Пока только один запуск: для сравнения нужны два. Следующее сохранение в эту папку, нашедшее посты, добавит ещё один.",
+ "Earlier run": "Ранний запуск",
+ "Later run": "Поздний запуск",
+ "Comparing…": "Сравнение…",
+ "Put these posts in a post list and search it in the Workbench.": "Поместить эти посты в список и искать его в рабочей области.",
+ "Search them": "Искать их",
+ "Compare runs…": "Сравнить запуски…",
+ "Every run into this folder, and what two of them differ by.": "Все запуски в эту папку и чем различаются два из них.",
+ "What two runs into a folder differ by: how many posts only the earlier chose, only the later, both; recovered (landed the second time, not the first), and still missing (landed in neither).": "Чем различаются два запуска в папку: сколько постов выбрал только ранний, только поздний, оба; восстановленные (сохранились во второй раз, но не в первый) и всё ещё недостающие (не сохранились ни разу).",
+ "Put one part of a comparison of two runs in a post list, so a search can name it: list:name, -list:name.": "Поместить одну часть сравнения двух запусков в список постов, чтобы на неё можно было сослаться в поиске: list:name, -list:name.",
+ "Every run into one folder of a ledger, oldest first: when it started, the posts it chose, and how many were saved, already there, failed, missing, never landed.": "Все запуски в одну папку записи, от старых к новым: когда начался, какие посты выбрал и сколько сохранено, уже было, не удалось, нет на сайте, так и не сохранилось.",
+ "Compare runs": "Сравнение запусков",
+ "In History, each folder's runs side by side: what each chose and saved, and what two of them differ by.": "В «Истории» — запуски каждой папки рядом: что каждый выбрал и сохранил и чем различаются два из них."
+}

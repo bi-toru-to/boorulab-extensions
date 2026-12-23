@@ -1,0 +1,13 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Keep only these tags": "Оставить только эти теги",
+ "Write only the tags named here; the post's other tags are left out. Tags a pipeline adds before or after the post's own are kept.": "Записывать только названные здесь теги; остальные теги поста исключаются. Теги, добавленные до или после собственных, сохраняются.",
+ "The tags written, by name; every other tag of the post is left out. * matches any run of characters.": "Записываемые теги, по имени; все прочие теги поста исключаются. * соответствует любой последовательности символов.",
+ "Tags kept": "Оставляемые теги",
+ "A tag-file step: only the tags named are written.": "Шаг файлов тегов: записываются только названные теги."
+}

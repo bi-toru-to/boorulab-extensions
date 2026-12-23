@@ -1,0 +1,181 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "files for {trainers}, for {family}": "файлы для {trainers}, для «{family}»",
+ "Made by BooruLab. Each picture or video here has a caption file of the same name; the files below point a trainer at them.": "Создано BooruLab. У каждого изображения и видео здесь есть файл подписи с тем же именем; файлы ниже указывают тренеру на них.",
+ "a trainer reads each file's caption: turn on tag files for this save": "тренер читает подпись каждого файла: включите файлы тегов для этого сохранения",
+ "the folder {folder} is not there": "папки {folder} нет",
+ "Hand-off to a trainer": "Передача тренеру",
+ "Files": "Файлы",
+ "The model family": "Семейство моделей",
+ "size: {px} pixels square, or the same area in other shapes": "размер: {px} пикселей в квадрате или та же площадь в других пропорциях",
+ "In the folder": "В папке",
+ "{n} pictures": {
+  "one": "{n} изображение",
+  "few": "{n} изображения",
+  "many": "{n} изображений",
+  "other": "{n} изображений"
+ },
+ "{n} videos": {
+  "one": "{n} видео",
+  "few": "{n} видео",
+  "many": "{n} видео",
+  "other": "{n} видео"
+ },
+ "videos cut to {frames} frames": "видео режутся до {frames} кадров",
+ "captions: booru tags work as they are": "подписи: теги с буру подходят как есть",
+ "captions: its text encoder reads sentences; tags work too, but sentences describe better": "подписи: его текстовый энкодер читает предложения; теги тоже работают, но предложения описывают лучше",
+ "known to train it: {trainers}": "умеют его обучать: {trainers}",
+ "{n} files are left out, so that none is trained twice: they are there only in the size not listed, full or resized": {
+  "one": "{n} файл пропущен, чтобы ничто не обучалось дважды: он есть только в том размере, который не указан (исходном или уменьшенном)",
+  "few": "{n} файла пропущены, чтобы ничто не обучалось дважды: они есть только в том размере, который не указан (исходном или уменьшенном)",
+  "many": "{n} файлов пропущены, чтобы ничто не обучалось дважды: они есть только в том размере, который не указан (исходном или уменьшенном)",
+  "other": "{n} файла пропущены, чтобы ничто не обучалось дважды: они есть только в том размере, который не указан (исходном или уменьшенном)"
+ },
+ "{n} files have no resized copy, so the full-size files are listed, not the resized ones": {
+  "one": "у {n} файла нет уменьшенной копии, поэтому указаны файлы в исходном размере, а не уменьшенные",
+  "few": "у {n} файлов нет уменьшенной копии, поэтому указаны файлы в исходном размере, а не уменьшенные",
+  "many": "у {n} файлов нет уменьшенной копии, поэтому указаны файлы в исходном размере, а не уменьшенные",
+  "other": "у {n} файла нет уменьшенной копии, поэтому указаны файлы в исходном размере, а не уменьшенные"
+ },
+ "it reads subfolders too, and would train {n} files twice, full size and resized: move one of the two out of the folder first": {
+  "one": "читает и вложенные папки и обучится на {n} файле дважды, в исходном размере и уменьшенном: сначала вынесите один из вариантов из папки",
+  "few": "читает и вложенные папки и обучится на {n} файлах дважды, в исходном размере и уменьшенном: сначала вынесите один из вариантов из папки",
+  "many": "читает и вложенные папки и обучится на {n} файлах дважды, в исходном размере и уменьшенном: сначала вынесите один из вариантов из папки",
+  "other": "читает и вложенные папки и обучится на {n} файла дважды, в исходном размере и уменьшенном: сначала вынесите один из вариантов из папки"
+ },
+ "{n} captions have underscores; for a model reading sentences, write tag files with spaces": {
+  "one": "в {n} подписи есть подчёркивания; для модели, читающей предложения, пишите файлы тегов с пробелами",
+  "few": "в {n} подписях есть подчёркивания; для модели, читающей предложения, пишите файлы тегов с пробелами",
+  "many": "в {n} подписях есть подчёркивания; для модели, читающей предложения, пишите файлы тегов с пробелами",
+  "other": "в {n} подписях есть подчёркивания; для модели, читающей предложения, пишите файлы тегов с пробелами"
+ },
+ "this family is for pictures: its trainers pass the videos over": "это семейство для изображений: его тренеры пропускают видео",
+ "it takes pictures only: the videos are left out of it": "принимает только изображения: видео в него не входят",
+ "Pictures, tag-trained models": "Изображения, модели на тегах",
+ "Pictures, models reading sentences": "Изображения, модели, читающие предложения",
+ "Videos, Wan": "Видео, Wan",
+ "Videos, LTX": "Видео, LTX",
+ "Videos, HunyuanVideo": "Видео, HunyuanVideo",
+ "Videos, another model": "Видео, другая модель",
+ "its datasets: list goes in the job's config, under process": "его список datasets: вставляется в конфиг задания, в process",
+ "A metadata.jsonl (Hugging Face image folder)": "metadata.jsonl (папка изображений Hugging Face)",
+ "a folder dataset read by Hugging Face datasets, diffusers' scripts and others": "набор данных в папке, который читают Hugging Face datasets, скрипты diffusers и другие",
+ "{n} files have no caption file.": {
+  "one": "У {n} файла нет файла подписи.",
+  "few": "У {n} файлов нет файла подписи.",
+  "many": "У {n} файлов нет файла подписи.",
+  "other": "У {n} файлов нет файла подписи."
+ },
+ "Written into {folder}: {files}.": "Записано в {folder}: {files}.",
+ "Writes the files training tools read into this folder, beside its pictures and their caption files, and HANDOFF.md saying which is for which tool. Nothing is trained or sent anywhere.": "Записывает в эту папку, рядом с изображениями и их файлами подписей, файлы, которые читают инструменты обучения, и HANDOFF.md о том, какой файл для какого инструмента. Ничего не обучается и никуда не отправляется.",
+ "Hand off {folder} to a trainer": "Передать {folder} тренеру",
+ "Hand off to a trainer…": "Передать тренеру…",
+ "Write the files training tools read into this folder.": "Записать в эту папку файлы, которые читают инструменты обучения.",
+ "Hand off to a trainer": "Передать тренеру",
+ "Write the files training tools read beside the saved pictures and videos, and HANDOFF.md saying which is for which tool.": "Записать рядом с сохранёнными изображениями и видео файлы, которые читают инструменты обучения, и HANDOFF.md о том, какой файл для какого инструмента.",
+ "What the model is like: its size, its videos' frame counts and rate, and whether it reads tags or sentences.": "Какова модель: её размер, число и частота кадров её видео и что она читает — теги или предложения.",
+ "Model family": "Семейство моделей",
+ "Files for": "Файлы для",
+ "ostris ai-toolkit": "ostris ai-toolkit",
+ "diffusion-pipe": "diffusion-pipe",
+ "kohya-ss sd-scripts": "kohya-ss sd-scripts",
+ "kohya-ss musubi-tuner": "kohya-ss musubi-tuner",
+ "SimpleTuner": "SimpleTuner",
+ "The side of the square whose area each picture is trained at. Empty: the family's.": "Сторона квадрата, по площади которого обучается каждое изображение. Пусто — значение семейства.",
+ "Frame counts": "Числа кадров",
+ "How many times each file is seen in a pass.": "Сколько раз каждый файл встречается за проход.",
+ "Repeats": "Повторы",
+ "Write the files training tools read into a saved folder, and HANDOFF.md.": "Записать в сохранённую папку файлы, которые читают инструменты обучения, и HANDOFF.md.",
+ "Writes the files training tools read beside a saved folder: kohya-ss, musubi-tuner, diffusion-pipe, ai-toolkit, SimpleTuner.": "Записывает рядом с сохранённой папкой файлы, которые читают инструменты обучения: kohya-ss, musubi-tuner, diffusion-pipe, ai-toolkit, SimpleTuner.",
+ "(the family's)": "(как у семейства)",
+ "it is not known to train this family": "неизвестно, обучает ли он это семейство",
+ "it does not read {kinds} files: {n} are left out": {
+  "one": "он не читает файлы {kinds}: {n} файл пропущен",
+  "few": "он не читает файлы {kinds}: {n} файла пропущено",
+  "many": "он не читает файлы {kinds}: {n} файлов пропущено",
+  "other": "он не читает файлы {kinds}: {n} файла пропущено"
+ },
+ "it stops at an empty caption file: write something in it, or take it out": "он останавливается на пустом файле подписи: впишите что-нибудь или уберите файл",
+ "it shuffles tags by splitting at commas, so yours stay in order": "он перемешивает теги, разделяя их по запятым, поэтому ваши останутся в прежнем порядке",
+ "it stops at a video without a caption file": "он останавливается на видео без файла подписи",
+ "{n} files have no caption file: diffusion-pipe passes them over, musubi-tuner too if they are pictures, and the others train them with an empty caption": {
+  "one": "у {n} файла нет файла подписи: diffusion-pipe его пропускает, musubi-tuner тоже, если это изображение, а остальные обучают с пустой подписью",
+  "few": "у {n} файлов нет файла подписи: diffusion-pipe их пропускает, musubi-tuner тоже, если это изображения, а остальные обучают с пустой подписью",
+  "many": "у {n} файлов нет файла подписи: diffusion-pipe их пропускает, musubi-tuner тоже, если это изображения, а остальные обучают с пустой подписью",
+  "other": "у {n} файлов нет файла подписи: diffusion-pipe их пропускает, musubi-tuner тоже, если это изображения, а остальные обучают с пустой подписью"
+ },
+ "{n} caption files are empty": {
+  "one": "{n} файл подписи пуст",
+  "few": "{n} файла подписи пусты",
+  "many": "{n} файлов подписи пусты",
+  "other": "{n} файла подписи пусты"
+ },
+ "{n} caption files are not UTF-8, and most trainers stop at such a file: save them again as UTF-8 first ({files})": {
+  "one": "{n} файл подписи не в UTF-8, а большинство тренеров на таком файле останавливается: сначала сохраните его заново в UTF-8 ({files})",
+  "few": "{n} файла подписи не в UTF-8, а большинство тренеров на таком файле останавливается: сначала сохраните их заново в UTF-8 ({files})",
+  "many": "{n} файлов подписи не в UTF-8, а большинство тренеров на таком файле останавливается: сначала сохраните их заново в UTF-8 ({files})",
+  "other": "{n} файла подписи не в UTF-8, а большинство тренеров на таком файле останавливается: сначала сохраните их заново в UTF-8 ({files})"
+ },
+ "{n} caption files are empty.": {
+  "one": "{n} файл подписи пуст.",
+  "few": "{n} файла подписи пусты.",
+  "many": "{n} файлов подписи пусты.",
+  "other": "{n} файла подписи пусты."
+ },
+ "{n} caption files are not UTF-8: HANDOFF.md names them.": {
+  "one": "{n} файл подписи не в UTF-8: он назван в HANDOFF.md.",
+  "few": "{n} файла подписи не в UTF-8: они названы в HANDOFF.md.",
+  "many": "{n} файлов подписи не в UTF-8: они названы в HANDOFF.md.",
+  "other": "{n} файла подписи не в UTF-8: они названы в HANDOFF.md."
+ },
+ "it takes a video's frames as they are: give videos {fps} frames a second first, or add source_fps, the rate they have, to its file": "он берёт кадры видео как есть: сначала приведите видео к {fps} кадрам в секунду или добавьте в его файл source_fps — их частоту",
+ "it brings videos to the model's frame rate itself": "он сам приводит видео к частоте кадров модели",
+ "videos at {fps} frames a second": "видео с частотой {fps} кадров в секунду",
+ "it spreads {frames} frames over the whole of each video, so a long one plays faster: cut videos short first": "он распределяет {frames} кадров по всему видео, поэтому длинное играет быстрее: сначала нарежьте видео короче",
+ "it leaves out videos shorter than {frames} frames": "он пропускает видео короче {frames} кадров",
+ "The tools a file is written for; each is small. None ticked: those known to train the family.": "Инструменты, для которых пишется файл; каждый файл небольшой. Если ничего не отмечено — те, что заведомо обучают это семейство.",
+ "What videos are cut to, each rounded down to a count the family allows. Empty: the family's.": "До скольких кадров режутся видео; каждое число округляется вниз до допустимого для семейства. Пусто — значение семейства.",
+ "How many tags at the start of each caption stay there where a tool shuffles tags: a word of your own before them, such as a style's name. ai-toolkit can keep none, so it shuffles only at 0.": "Сколько тегов в начале каждой подписи остаются на месте, когда инструмент перемешивает теги: например, ваше слово перед ними, такое как название стиля. ai-toolkit не умеет их удерживать, поэтому перемешивает только при 0.",
+ "First tags kept in place": "Первые теги на месте",
+ "(none: those known to train the family)": "(ничего: те, что заведомо обучают семейство)",
+ "from an earlier hand-off, not renewed: {files}": "из прежней передачи, не обновлены: {files}",
+ "it shuffles the tags at every step, and so stops if started with --cache_text_encoder_outputs: leave that out, or write shuffle_caption = false in its file": "он перемешивает теги на каждом шаге и поэтому останавливается, если запущен с --cache_text_encoder_outputs: уберите этот параметр или впишите в его файл shuffle_caption = false",
+ "nothing in this folder is for it: its file lists no picture or video": "в этой папке для него ничего нет: в его файле не указано ни изображений, ни видео",
+ "on Windows it runs in WSL 2, so the paths are as they are there: /mnt/c/…": "в Windows он работает в WSL 2, поэтому пути записаны так, как там: /mnt/c/…",
+ "it reads subfolders too, so it would train what is in {folders}: move that out of the folder first": "читает и вложенные папки и обучится на том, что лежит в {folders}: сначала вынесите это из папки",
+ "for SD 1.5 and SDXL it reads the first 75 tokens of a caption, about 20 tags, and {n} captions are longer: start it with --max_token_length 225": {
+  "one": "для SD 1.5 и SDXL он читает первые 75 токенов подписи, около 20 тегов, а {n} подпись длиннее: запускайте его с --max_token_length 225",
+  "few": "для SD 1.5 и SDXL он читает первые 75 токенов подписи, около 20 тегов, а {n} подписи длиннее: запускайте его с --max_token_length 225",
+  "many": "для SD 1.5 и SDXL он читает первые 75 токенов подписи, около 20 тегов, а {n} подписей длиннее: запускайте его с --max_token_length 225",
+  "other": "для SD 1.5 и SDXL он читает первые 75 токенов подписи, около 20 тегов, а {n} подписи длиннее: запускайте его с --max_token_length 225"
+ },
+ "for SD 1.5, hand the folder off again with the size 512: it was made at that": "для SD 1.5 передайте папку ещё раз с размером 512: эта модель создана на нём",
+ "left out: {folders}, with only files of the same names as those listed, such as masks or a backup": "не включено: {folders}; там только файлы с теми же именами, что у перечисленных, например маски или резервная копия",
+ "{n} captions have backslashes before parentheses, which a trainer reads as part of the tag: write the tag files with no escaping": {
+  "one": "{n} подпись содержит обратную косую черту перед скобками, и программа обучения прочтёт её как часть тега: запишите файлы тегов без экранирования",
+  "few": "{n} подписи содержат обратную косую черту перед скобками, и программа обучения прочтёт её как часть тега: запишите файлы тегов без экранирования",
+  "many": "{n} подписей содержат обратную косую черту перед скобками, и программа обучения прочтёт её как часть тега: запишите файлы тегов без экранирования",
+  "other": "{n} подписи содержат обратную косую черту перед скобками, и программа обучения прочтёт её как часть тега: запишите файлы тегов без экранирования"
+ },
+ "{n} captions have tags about the file, such as highres or commentary, which teach nothing of the picture: write the tag files with \"Only what the picture shows\" on": {
+  "one": "{n} подпись содержит теги о файле, например highres или commentary, которые ничего не говорят об изображении: запишите файлы тегов с включённой настройкой «Только то, что изображено»",
+  "few": "{n} подписи содержат теги о файле, например highres или commentary, которые ничего не говорят об изображении: запишите файлы тегов с включённой настройкой «Только то, что изображено»",
+  "many": "{n} подписей содержат теги о файле, например highres или commentary, которые ничего не говорят об изображении: запишите файлы тегов с включённой настройкой «Только то, что изображено»",
+  "other": "{n} подписи содержат теги о файле, например highres или commentary, которые ничего не говорят об изображении: запишите файлы тегов с включённой настройкой «Только то, что изображено»"
+ },
+ "dataset = {file} in the run's own config": "dataset = {file} в собственном конфиге запуска",
+ "Nothing in the folder is for this model family: choose another, such as a video one for videos.": "В папке нет ничего для этого семейства моделей: выберите другое, например для видео — одно из видеосемейств.",
+ "{n} folders in it are left out: HANDOFF.md names them.": {
+  "one": "{n} папка в ней не включена: её имя в HANDOFF.md.",
+  "few": "{n} папки в ней не включены: их имена в HANDOFF.md.",
+  "many": "{n} папок в ней не включены: их имена в HANDOFF.md.",
+  "other": "{n} папки в ней не включены: их имена в HANDOFF.md."
+ },
+ "Pictures, tag-trained models: SDXL, Illustrious, NoobAI, Anima, SD 1.5": "Изображения, модели на тегах: SDXL, Illustrious, NoobAI, Anima, SD 1.5",
+ "Pictures, models reading sentences: FLUX.1, FLUX.2, Krea, Chroma, Qwen-Image, Z-Image, HiDream": "Изображения, модели, читающие предложения: FLUX.1, FLUX.2, Krea, Chroma, Qwen-Image, Z-Image, HiDream"
+}

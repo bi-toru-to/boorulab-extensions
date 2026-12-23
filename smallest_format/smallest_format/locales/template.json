@@ -1,0 +1,9 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "Smallest of several formats": {},
+ "Write each image in every format named and keep the smallest file.": {},
+ "The formats tried; the smallest is kept.": {},
+ "Formats tried": {},
+ "WebP losslessly, as PNG is; JPEG is never lossless, and loses transparency.": {},
+ "Saves each image in whichever format is smallest.": {}
+}

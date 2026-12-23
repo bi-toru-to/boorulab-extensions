@@ -1,0 +1,15 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "{algorithm} of each saved file, into {file}": "{algorithm} каждого сохранённого файла, в {file}",
+ "Checksum file": "Файл контрольных сумм",
+ "Write a checksum of every saved file into the folder, as sha256sum does.": "Записать контрольную сумму каждого сохранённого файла в папку, как это делает sha256sum.",
+ "The hash: sha256 unless a tool wants another.": "Хеш: sha256, если другой не нужен какому-либо инструменту.",
+ "Hash": "Хеш",
+ "The file written into the save's folder.": "Файл, записываемый в папку сохранения.",
+ "A save step: a checksum of every file saved.": "Шаг сохранения: контрольная сумма каждого сохранённого файла."
+}

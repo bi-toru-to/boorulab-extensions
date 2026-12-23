@@ -1,0 +1,17 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "one post per pool, {which}": {},
+ "its first page": {},
+ "its best by {by}": {},
+ "one post per pool, {which}; posts in no pool left out": {},
+ "pick one of {picks}, not {pick!r}": {},
+ "posts in no pool are kept or dropped, not {value!r}": {},
+ "one post per pool needs a database with pools": {},
+ "One post per pool": {},
+ "Each pool among the results shows as one post: its first page there, or its best.": {},
+ "Which post": {},
+ "first: the pool's earliest page among the results; or its best by score, favourites, date, id or file size.": {},
+ "Posts in no pool": {},
+ "Kept as they are, unless dropped.": {},
+ "A search step: each pool among the results shows as one post.": {}
+}

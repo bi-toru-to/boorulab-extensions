@@ -1,0 +1,22 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "one post per pool, {which}": "по одному посту на пул: {which}",
+ "its first page": "его первая страница",
+ "its best by {by}": "лучший по {by}",
+ "one post per pool, {which}; posts in no pool left out": "по одному посту на пул: {which}; посты вне пулов исключены",
+ "pick one of {picks}, not {pick!r}": "выберите одно из: {picks}, а не «{pick}»",
+ "posts in no pool are kept or dropped, not {value!r}": "посты вне пулов либо сохраняются (keep), либо исключаются (drop), а не «{value}»",
+ "one post per pool needs a database with pools": "Для «одного поста на пул» нужна база данных с пулами",
+ "One post per pool": "Один пост на пул",
+ "Each pool among the results shows as one post: its first page there, or its best.": "Каждый пул среди результатов показывается одним постом: его первой страницей среди них или лучшим.",
+ "Which post": "Какой пост",
+ "first: the pool's earliest page among the results; or its best by score, favourites, date, id or file size.": "first — самая ранняя страница пула среди результатов; или лучший по оценке, избранному, дате, id или размеру файла.",
+ "Posts in no pool": "Посты вне пулов",
+ "Kept as they are, unless dropped.": "Остаются как есть, если их не исключить.",
+ "A search step: each pool among the results shows as one post.": "Шаг поиска: каждый пул среди результатов показывается одним постом."
+}

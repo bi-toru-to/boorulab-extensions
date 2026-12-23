@@ -1,0 +1,16 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Drop implied tags reads the database's tag implications; there is no database here": "“去除被蕴含的标签”需要读取数据库中的标签蕴含关系；这里没有数据库",
+ "Drop implied tags": "去除被蕴含的标签",
+ "Leave out every tag that another tag of the same post implies, following chains (red_fox implies fox, which implies canine): the file keeps the most specific tags.": "沿着蕴含链，去除同一帖子中被其他标签蕴含的每个标签（red_fox 蕴含 fox，fox 又蕴含 canine）：文件只保留最具体的标签。",
+ "By the site's status: active ones, unless you want pending ones too.": "按站点上的状态：只用生效的，除非你也想算上待定的。",
+ "Implications that count": "计入的蕴含关系",
+ "red_fox implies fox, which implies canine: drop both. Off, only what a tag implies directly.": "red_fox 蕴含 fox，fox 又蕴含 canine：两者都去除。关闭后，只去除直接被蕴含的标签。",
+ "Follow chains": "沿蕴含链",
+ "A tag-file step: tags another tag of the post implies are left out.": "标签文件步骤：去除被帖子中其他标签蕴含的标签。"
+}

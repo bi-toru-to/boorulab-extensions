@@ -1,0 +1,20 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Videos, with FFmpeg": "Видео через FFmpeg",
+ "Resize webm and mp4 videos with FFmpeg: the shorter side at most the save's own limit, never enlarged, in the same format.": "Уменьшать видео webm и mp4 через FFmpeg: короткая сторона не больше предела сохранения, без увеличения, в том же формате.",
+ "Lower is better and larger. Around 23 to 32 is usual.": "Меньше — лучше и крупнее. Обычно от 23 до 32.",
+ "Quality (CRF)": "Качество (CRF)",
+ "For mp4: slower makes a smaller file.": "Для mp4: медленнее — файл меньше.",
+ "Speed (mp4)": "Скорость (mp4)",
+ "Encode every video again, even with no size limit, to shrink them by quality alone.": "Перекодировать каждое видео, даже без предела размера, — чтобы уменьшить их только за счёт качества.",
+ "Encode every video": "Перекодировать все видео",
+ "Keep the sound.": "Сохранить звук.",
+ "Keep the sound": "Сохранить звук",
+ "Resizes webm and mp4 videos with FFmpeg.": "Уменьшает видео webm и mp4 через FFmpeg.",
+ "FFmpeg was not found: install it, and {how}": "FFmpeg не найден: установите его и {how}"
+}

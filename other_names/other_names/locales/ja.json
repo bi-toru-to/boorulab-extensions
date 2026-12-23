@@ -1,0 +1,12 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Tags by their other names": "別名でタグを探す",
+ "The search box finds a tag by its names in other languages and spellings: 初音ミク finds hatsune_miku.": "検索ボックスで、他の言語や表記の名前からタグを見つけます。初音ミク で hatsune_miku が見つかります。",
+ "Tags by their other names: in other languages, scripts and spellings, as the site's wiki pages and artists list them.": "別名でタグを探します。サイトの Wiki ページや絵師の一覧にある、他の言語・文字・表記の名前が対象です。",
+ "Also called {other}": "別名：{other}"
+}

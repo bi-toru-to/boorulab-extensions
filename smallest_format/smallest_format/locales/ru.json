@@ -1,0 +1,14 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Smallest of several formats": "Наименьший из форматов",
+ "Write each image in every format named and keep the smallest file.": "Записать каждое изображение во всех названных форматах и оставить самый маленький файл.",
+ "The formats tried; the smallest is kept.": "Пробуемые форматы; остаётся самый маленький.",
+ "Formats tried": "Пробуемые форматы",
+ "WebP losslessly, as PNG is; JPEG is never lossless, and loses transparency.": "WebP без потерь, как PNG; JPEG всегда с потерями и теряет прозрачность.",
+ "Saves each image in whichever format is smallest.": "Сохраняет каждое изображение в самом компактном формате."
+}

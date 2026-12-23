@@ -1,0 +1,15 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "FFmpeg was not found: install it, and {how}": {},
+ "Videos, with FFmpeg": {},
+ "Resize webm and mp4 videos with FFmpeg: the shorter side at most the save's own limit, never enlarged, in the same format.": {},
+ "Lower is better and larger. Around 23 to 32 is usual.": {},
+ "Quality (CRF)": {},
+ "For mp4: slower makes a smaller file.": {},
+ "Speed (mp4)": {},
+ "Encode every video again, even with no size limit, to shrink them by quality alone.": {},
+ "Encode every video": {},
+ "Keep the sound.": {},
+ "Keep the sound": {},
+ "Resizes webm and mp4 videos with FFmpeg.": {}
+}

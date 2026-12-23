@@ -1,0 +1,26 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "the folder {folder} is not there": {},
+ "Rewrite the tag files in {folder}": {},
+ "The first posts' tag files, now and after": {},
+ "(empty)": {},
+ "Rewriting the tag files in {folder}. Progress shows in Jobs.": {},
+ "Each post saved into this folder gets its tag file written again, as set here; tag files already so are left alone. No picture is touched, and nothing is fetched.": {},
+ "It starts as the Save dialog was last set.": {},
+ "Rewrite": {},
+ "{n} tag files written, {unchanged} already so.": {
+  "plural": true,
+  "one": "{n} tag file written, {unchanged} already so."
+ },
+ "{n} files in the folder are no post it knows, such as {example}.": {
+  "plural": true,
+  "one": "{n} file in the folder is no post it knows, such as {example}."
+ },
+ "{file} still has the old tags: hand the folder off again with {file} ticked to renew it.": {},
+ "Rewrite tag files…": {},
+ "Write this folder's tag files again, another way, without fetching anything.": {},
+ "Write the tag files of one saved folder again, as the options say: each post the folder's record knows, found by its file's content or name, gets its tag file beside it; those already as asked are left alone. No picture is touched.": {},
+ "The first few posts of a saved folder: each one's tag file as it is now, and as these options would write it. Nothing is written.": {},
+ "Rewrite tag files": {},
+ "Write a saved folder's tag files again, another way, without fetching anything.": {}
+}

@@ -1,0 +1,41 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "looks like {what}": {},
+ "alike within {n} bits": {},
+ "no saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures": {},
+ "give a post id, or hash: and 16 hex digits, not {value!r}": {},
+ "post {id} has no saved picture that is hashed: save it, then hash the saved pictures again": {},
+ "Hash saved pictures": {},
+ "there is no file at {path}": {},
+ "{name} could not be read as a picture": {},
+ "hash the pictures": {},
+ "Hashing the saved pictures. Progress shows in Jobs.": {},
+ "{n} saved pictures hashed, of {posts} posts, in {folders} folders.": {
+  "plural": true,
+  "one": "{n} saved picture hashed, of {posts} posts, in {folders} folders."
+ },
+ "{n} could not be read, such as {example}.": {
+  "plural": true,
+  "one": "{n} could not be read, such as {example}."
+ },
+ "Picture file": {},
+ "e.g. C:\\Pictures\\found.jpg": {},
+ "The saved posts whose pictures look like this one, a file from anywhere. Only saved pictures that were hashed are searched.": {},
+ "Find": {},
+ "Find posts like a picture": {},
+ "No saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures.": {},
+ "Find similar saved pictures": {},
+ "Read every picture this database's saves put in their folders, so a search can ask what looks like one.": {},
+ "Find posts like a picture…": {},
+ "The saved posts whose pictures look like a file from anywhere.": {},
+ "Looks like": {},
+ "Saved posts whose pictures look like this post's (its id), or a picture's (hash: and its 16 hex digits). Needs the saved pictures hashed.": {},
+ "Alike within": {},
+ "For Looks like: at most this many of the hashes' 64 bits apart. 0 is the same picture resized or saved again; 10 if not set.": {},
+ "A picture's hash, as similar_to takes it: hash: and 16 hex digits.": {},
+ "The hash of a post's saved picture, as similar_to takes it: hash: and 16 hex digits.": {},
+ "Hash every picture this database's saves put in their folders, each with its post, so a search can ask what looks like one; pictures hashed before and unchanged are kept.": {},
+ "How many saved pictures, of how many posts, are hashed (0 before the first time).": {},
+ "Similar pictures": {},
+ "Search for the saved posts whose pictures look like a post's, or a file's.": {}
+}

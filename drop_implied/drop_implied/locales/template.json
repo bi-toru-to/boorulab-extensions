@@ -1,0 +1,11 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "Drop implied tags reads the database's tag implications; there is no database here": {},
+ "Drop implied tags": {},
+ "Leave out every tag that another tag of the same post implies, following chains (red_fox implies fox, which implies canine): the file keeps the most specific tags.": {},
+ "By the site's status: active ones, unless you want pending ones too.": {},
+ "Implications that count": {},
+ "red_fox implies fox, which implies canine: drop both. Off, only what a tag implies directly.": {},
+ "Follow chains": {},
+ "A tag-file step: tags another tag of the post implies are left out.": {}
+}

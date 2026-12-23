@@ -1,0 +1,44 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "looks like {what}": "{what} に似ている",
+ "alike within {n} bits": "{n} ビット以内で類似",
+ "no saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures": "ハッシュ済みの保存画像はまだありません。ソースでデータベースを右クリックし、「保存画像をハッシュ」を選んでください",
+ "give a post id, or hash: and 16 hex digits, not {value!r}": "投稿 ID か、hash: と 16 桁の16進数を指定してください（{value!r} は使えません）",
+ "post {id} has no saved picture that is hashed: save it, then hash the saved pictures again": "投稿 {id} には、ハッシュ済みの保存画像がありません。保存してから、保存画像をもう一度ハッシュしてください",
+ "Hash saved pictures": "保存画像をハッシュ",
+ "there is no file at {path}": "{path} にファイルがありません",
+ "{name} could not be read as a picture": "{name} を画像として読み込めませんでした",
+ "hash the pictures": "画像をハッシュ",
+ "Hashing the saved pictures. Progress shows in Jobs.": "保存画像をハッシュしています。進行状況はジョブに表示されます。",
+ "{n} saved pictures hashed, of {posts} posts, in {folders} folders.": {
+  "other": "{folders} 個のフォルダーにある {posts} 件の投稿の保存画像 {n} 枚をハッシュしました。"
+ },
+ "{n} could not be read, such as {example}.": {
+  "other": "{n} 件は読み込めませんでした（例：{example}）。"
+ },
+ "Picture file": "画像ファイル",
+ "e.g. C:\\Pictures\\found.jpg": "例：C:\\Pictures\\found.jpg",
+ "The saved posts whose pictures look like this one, a file from anywhere. Only saved pictures that were hashed are searched.": "この画像（どこにあるファイルでも可）に似た画像の保存済み投稿。ハッシュ済みの保存画像だけが検索されます。",
+ "Find": "検索",
+ "Find posts like a picture": "画像に似た投稿を探す",
+ "No saved pictures are hashed yet: in Sources, right-click the database and choose Hash saved pictures.": "ハッシュ済みの保存画像はまだありません。ソースでデータベースを右クリックし、「保存画像をハッシュ」を選んでください。",
+ "Find similar saved pictures": "似ている保存画像を探す",
+ "Read every picture this database's saves put in their folders, so a search can ask what looks like one.": "このデータベースの保存でフォルダーに入れたすべての画像を読み込み、似ている画像を検索できるようにします。",
+ "Find posts like a picture…": "画像に似た投稿を探す…",
+ "The saved posts whose pictures look like a file from anywhere.": "どこにあるファイルでも、それに似た画像の保存済み投稿。",
+ "Looks like": "似ている画像",
+ "Saved posts whose pictures look like this post's (its id), or a picture's (hash: and its 16 hex digits). Needs the saved pictures hashed.": "この投稿（ID）や画像（hash: と 16 桁の16進数）に似た画像の保存済み投稿。保存画像のハッシュが必要です。",
+ "Alike within": "類似の範囲",
+ "For Looks like: at most this many of the hashes' 64 bits apart. 0 is the same picture resized or saved again; 10 if not set.": "「似ている画像」用：ハッシュの 64 ビットのうち、違いがこの数以下。0 はサイズ変更や再保存しただけの同じ画像。未設定なら 10。",
+ "A picture's hash, as similar_to takes it: hash: and 16 hex digits.": "similar_to で使える形の画像のハッシュ：hash: と 16 桁の16進数。",
+ "The hash of a post's saved picture, as similar_to takes it: hash: and 16 hex digits.": "投稿の保存画像のハッシュ（similar_to で使える形）：hash: と 16 桁の16進数。",
+ "Hash every picture this database's saves put in their folders, each with its post, so a search can ask what looks like one; pictures hashed before and unchanged are kept.": "このデータベースの保存でフォルダーに入れたすべての画像を投稿ごとにハッシュし、似ている画像を検索できるようにします。以前ハッシュして変わっていない画像はそのまま使います。",
+ "How many saved pictures, of how many posts, are hashed (0 before the first time).": "ハッシュ済みの保存画像の数と、その投稿の数（初回前は 0）。",
+ "Similar pictures": "似ている画像",
+ "Search for the saved posts whose pictures look like a post's, or a file's.": "投稿やファイルに似た画像の保存済み投稿を検索します。"
+}

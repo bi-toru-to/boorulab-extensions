@@ -1,0 +1,34 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "no export format {name!r}; one of {names}": "нет формата экспорта {name!r}; есть: {names}",
+ "{name!r} cannot be a file's name": "{name!r} не может быть именем файла",
+ "the folder {folder} is not there": "папки {folder} нет",
+ "{file} is there already; choose another name, or replace it": "{file} уже есть; выберите другое имя или замените его",
+ "Export as {file}": "Экспорт в {file}",
+ "write the posts": "запись постов",
+ "The posts the search selects": "Посты, выбранные поиском",
+ "The whole database": "Вся база",
+ "Exporting into {folder}. Progress shows in Jobs.": "Экспорт в {folder}. Прогресс — в «Задачах».",
+ "Export": "Экспорт",
+ "The format's ending is added if the name lacks it.": "Если в имени нет расширения формата, оно будет добавлено.",
+ "Export as": "Экспорт в формате",
+ "{n} posts exported to {file} ({size}).": {
+  "one": "{n} пост экспортирован в {file} ({size}).",
+  "few": "{n} поста экспортировано в {file} ({size}).",
+  "many": "{n} постов экспортировано в {file} ({size}).",
+  "other": "{n} поста экспортировано в {file} ({size})."
+ },
+ "Export as…": "Экспорт в формате…",
+ "Export the posts the search selects, or the whole database, as an SQLite file or another format.": "Экспортировать выбранные поиском посты или всю базу в файл SQLite или другой формат.",
+ "Export the posts the query selects, or the whole database, with their tags and pools, as one file in one of the formats export_formats lists.": "Экспортировать выбранные запросом посты или всю базу вместе с тегами и пулами в один файл одного из форматов export_formats.",
+ "The formats File > Export as… offers: each one's name, label, help and suffix.": "Форматы, которые предлагает «Файл > Экспорт в формате…»: имя, название, описание и расширение каждого.",
+ "The formats File > Export as… can write.": "Форматы, в которые может записывать «Файл > Экспорт в формате…».",
+ "SQLite database": "База SQLite",
+ "One file any SQL tool opens: posts, tags, the tags of each post, pools and what was exported, indexed for joins.": "Один файл, который открывает любой инструмент SQL: посты, теги, теги каждого поста, пулы и сведения об экспорте, с индексами для объединений.",
+ "Export the posts a search selects, or a whole database, as an SQLite file, or in any format another extension adds.": "Экспортировать выбранные поиском посты или всю базу в файл SQLite — и в любой формат, который добавит другое расширение."
+}

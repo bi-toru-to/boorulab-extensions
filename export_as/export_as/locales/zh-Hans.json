@@ -1,0 +1,31 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "no export format {name!r}; one of {names}": "没有导出格式 {name!r}；可选：{names}",
+ "{name!r} cannot be a file's name": "{name!r} 不能作为文件名",
+ "the folder {folder} is not there": "文件夹 {folder} 不存在",
+ "{file} is there already; choose another name, or replace it": "{file} 已存在；请换一个名称，或替换它",
+ "Export as {file}": "导出为 {file}",
+ "write the posts": "写入帖子",
+ "The posts the search selects": "搜索选中的帖子",
+ "The whole database": "整个数据库",
+ "Exporting into {folder}. Progress shows in Jobs.": "正在导出到 {folder}。进度显示在“任务”中。",
+ "Export": "导出",
+ "The format's ending is added if the name lacks it.": "如果名称没有该格式的扩展名，会自动加上。",
+ "Export as": "导出为",
+ "{n} posts exported to {file} ({size}).": {
+  "other": "已将 {n} 个帖子导出到 {file}（{size}）。"
+ },
+ "Export as…": "导出为…",
+ "Export the posts the search selects, or the whole database, as an SQLite file or another format.": "把搜索选中的帖子或整个数据库导出为 SQLite 文件或其他格式。",
+ "Export the posts the query selects, or the whole database, with their tags and pools, as one file in one of the formats export_formats lists.": "把查询选中的帖子或整个数据库，连同其标签和图集，导出为 export_formats 所列格式之一的单个文件。",
+ "The formats File > Export as… offers: each one's name, label, help and suffix.": "“文件 > 导出为…”提供的格式：每种格式的名称、标签、说明和扩展名。",
+ "The formats File > Export as… can write.": "“文件 > 导出为…”可以写出的格式。",
+ "SQLite database": "SQLite 数据库",
+ "One file any SQL tool opens: posts, tags, the tags of each post, pools and what was exported, indexed for joins.": "任何 SQL 工具都能打开的单个文件：帖子、标签、每个帖子的标签、图集和导出说明，已为连接查询建立索引。",
+ "Export the posts a search selects, or a whole database, as an SQLite file, or in any format another extension adds.": "把搜索选中的帖子或整个数据库导出为 SQLite 文件，也可以导出为其他扩展添加的任何格式。"
+}

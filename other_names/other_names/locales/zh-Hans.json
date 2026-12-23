@@ -1,0 +1,12 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Tags by their other names": "按别名查找标签",
+ "The search box finds a tag by its names in other languages and spellings: 初音ミク finds hatsune_miku.": "搜索框可以通过其他语言和写法的名称找到标签：输入 初音未来 即可找到 hatsune_miku。",
+ "Tags by their other names: in other languages, scripts and spellings, as the site's wiki pages and artists list them.": "按别名查找标签：站点的 Wiki 页面和画师列表中列出的其他语言、文字和写法的名称。",
+ "Also called {other}": "又名：{other}"
+}

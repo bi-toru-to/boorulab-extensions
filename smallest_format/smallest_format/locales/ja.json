@@ -1,0 +1,14 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Smallest of several formats": "複数形式で最小のもの",
+ "Write each image in every format named and keep the smallest file.": "各画像を指定したすべての形式で書き出し、最も小さいファイルを残します。",
+ "The formats tried; the smallest is kept.": "試す形式。最も小さいものを残します。",
+ "Formats tried": "試す形式",
+ "WebP losslessly, as PNG is; JPEG is never lossless, and loses transparency.": "WebP を PNG と同じく可逆で書き出します。JPEG は可逆にならず、透明部分も失われます。",
+ "Saves each image in whichever format is smallest.": "各画像を最も小さくなる形式で保存します。"
+}

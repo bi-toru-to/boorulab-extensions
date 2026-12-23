@@ -1,0 +1,22 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "one post per pool, {which}": "每个图集一个帖子：{which}",
+ "its first page": "其第一页",
+ "its best by {by}": "按 {by} 最佳的一个",
+ "one post per pool, {which}; posts in no pool left out": "每个图集一个帖子：{which}；不在任何图集中的帖子被排除",
+ "pick one of {picks}, not {pick!r}": "请从 {picks} 中选择一个，而不是“{pick}”",
+ "posts in no pool are kept or dropped, not {value!r}": "不在任何图集中的帖子只能保留（keep）或排除（drop），而不是“{value}”",
+ "one post per pool needs a database with pools": "“每个图集一个帖子”需要包含图集的数据库",
+ "One post per pool": "每个图集一个帖子",
+ "Each pool among the results shows as one post: its first page there, or its best.": "结果中的每个图集只显示为一个帖子：其在结果中的第一页，或其中最佳的一个。",
+ "Which post": "哪个帖子",
+ "first: the pool's earliest page among the results; or its best by score, favourites, date, id or file size.": "first：图集在结果中最早的一页；或按分数、收藏数、日期、ID 或文件大小最佳的一个。",
+ "Posts in no pool": "不在任何图集中的帖子",
+ "Kept as they are, unless dropped.": "除非排除，否则原样保留。",
+ "A search step: each pool among the results shows as one post.": "搜索步骤：结果中的每个图集只显示为一个帖子。"
+}

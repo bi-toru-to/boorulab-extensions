@@ -1,0 +1,8 @@
+# New versions of the GitHub Actions CI and the release use (pinned by commit), offered
+# weekly as pull requests. The extensions' one dependency is BooruLab itself.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

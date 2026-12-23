@@ -1,0 +1,35 @@
+{
+ "@meta": {
+  "name": "Русский",
+  "english": "Russian",
+  "dir": "ltr",
+  "machine": true
+ },
+ "the folder {folder} is not there": "папки {folder} нет",
+ "Rewrite the tag files in {folder}": "Переписать файлы тегов в {folder}",
+ "The first posts' tag files, now and after": "Файлы тегов первых постов: сейчас и после",
+ "(empty)": "(пусто)",
+ "Rewriting the tag files in {folder}. Progress shows in Jobs.": "Файлы тегов в {folder} переписываются. Прогресс — в «Задачах».",
+ "Each post saved into this folder gets its tag file written again, as set here; tag files already so are left alone. No picture is touched, and nothing is fetched.": "Для каждого поста, сохранённого в эту папку, файл тегов будет переписан, как задано здесь; уже такие файлы не трогаются. Изображения не меняются, ничего не загружается.",
+ "It starts as the Save dialog was last set.": "Вначале стоят последние настройки окна сохранения.",
+ "Rewrite": "Переписать",
+ "{n} tag files written, {unchanged} already so.": {
+  "one": "Записан {n} файл тегов, {unchanged} уже были такими.",
+  "few": "Записано {n} файла тегов, {unchanged} уже были такими.",
+  "many": "Записано {n} файлов тегов, {unchanged} уже были такими.",
+  "other": "Записано {n} файла тегов, {unchanged} уже были такими."
+ },
+ "{n} files in the folder are no post it knows, such as {example}.": {
+  "one": "{n} файл в папке не соответствует ни одному известному посту, например {example}.",
+  "few": "{n} файла в папке не соответствуют ни одному известному посту, например {example}.",
+  "many": "{n} файлов в папке не соответствуют ни одному известному посту, например {example}.",
+  "other": "{n} файла в папке не соответствуют ни одному известному посту, например {example}."
+ },
+ "{file} still has the old tags: hand the folder off again with {file} ticked to renew it.": "В {file} остались старые теги: передайте папку ещё раз, отметив {file}, чтобы обновить его.",
+ "Rewrite tag files…": "Переписать файлы тегов…",
+ "Write this folder's tag files again, another way, without fetching anything.": "Переписать файлы тегов этой папки по-другому, ничего не загружая.",
+ "Write the tag files of one saved folder again, as the options say: each post the folder's record knows, found by its file's content or name, gets its tag file beside it; those already as asked are left alone. No picture is touched.": "Переписать файлы тегов одной сохранённой папки, как сказано в параметрах: для каждого поста из записи папки, найденного по содержимому или имени файла, рядом пишется файл тегов; уже такие не трогаются. Изображения не меняются.",
+ "The first few posts of a saved folder: each one's tag file as it is now, and as these options would write it. Nothing is written.": "Первые посты сохранённой папки: файл тегов каждого сейчас и каким его запишут эти параметры. Ничего не записывается.",
+ "Rewrite tag files": "Переписывание файлов тегов",
+ "Write a saved folder's tag files again, another way, without fetching anything.": "Переписать файлы тегов сохранённой папки по-другому, ничего не загружая."
+}

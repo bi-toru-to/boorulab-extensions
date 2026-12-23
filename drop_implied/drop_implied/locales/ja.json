@@ -1,0 +1,16 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "Drop implied tags reads the database's tag implications; there is no database here": "「含意されるタグを除外」はデータベースのタグの含意を読み取ります。ここにはデータベースがありません",
+ "Drop implied tags": "含意されるタグを除外",
+ "Leave out every tag that another tag of the same post implies, following chains (red_fox implies fox, which implies canine): the file keeps the most specific tags.": "同じ投稿の別のタグが含意するタグを、連鎖をたどってすべて除外します（red_fox は fox を、fox は canine を含意します）。ファイルには最も具体的なタグが残ります。",
+ "By the site's status: active ones, unless you want pending ones too.": "サイトでの状態で選びます。保留中のものも含めたい場合を除き、有効なものだけです。",
+ "Implications that count": "対象にする含意",
+ "red_fox implies fox, which implies canine: drop both. Off, only what a tag implies directly.": "red_fox は fox を、fox は canine を含意します。両方を除外します。オフにすると、直接含意されるタグだけを除外します。",
+ "Follow chains": "連鎖をたどる",
+ "A tag-file step: tags another tag of the post implies are left out.": "タグファイルのステップ：投稿の別のタグが含意するタグを除外します。"
+}

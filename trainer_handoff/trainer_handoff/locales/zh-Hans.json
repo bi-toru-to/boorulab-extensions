@@ -1,0 +1,130 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "files for {trainers}, for {family}": "{trainers} 的文件（{family}）",
+ "Made by BooruLab. Each picture or video here has a caption file of the same name; the files below point a trainer at them.": "由 BooruLab 生成。这里的每张图片或每个视频都有同名的标注文件；下面的文件让训练工具找到它们。",
+ "a trainer reads each file's caption: turn on tag files for this save": "训练工具会读取每个文件的标注：请为此次保存开启标签文件",
+ "the folder {folder} is not there": "文件夹 {folder} 不存在",
+ "Hand-off to a trainer": "交给训练工具",
+ "Files": "文件",
+ "The model family": "模型系列",
+ "size: {px} pixels square, or the same area in other shapes": "尺寸：{px} 像素见方，或其他形状的相同面积",
+ "In the folder": "文件夹中",
+ "{n} pictures": {
+  "other": "{n} 张图片"
+ },
+ "{n} videos": {
+  "other": "{n} 个视频"
+ },
+ "videos cut to {frames} frames": "视频截取为 {frames} 帧",
+ "captions: booru tags work as they are": "标注：booru 标签可直接使用",
+ "captions: its text encoder reads sentences; tags work too, but sentences describe better": "标注：其文本编码器读取句子；标签也可以，但句子描述得更好",
+ "known to train it: {trainers}": "已知可训练它的工具：{trainers}",
+ "{n} files are left out, so that none is trained twice: they are there only in the size not listed, full or resized": {
+  "other": "为避免重复训练，已排除 {n} 个文件：它们只存在于未列出的尺寸中（原尺寸或缩放后）"
+ },
+ "{n} files have no resized copy, so the full-size files are listed, not the resized ones": {
+  "other": "{n} 个文件没有缩放后的副本，因此列出的是原尺寸文件，而不是缩放后的文件"
+ },
+ "it reads subfolders too, and would train {n} files twice, full size and resized: move one of the two out of the folder first": {
+  "other": "它还会读取子文件夹，{n} 个文件会以原尺寸和缩放后两种尺寸各训练一次：请先把其中一种移出该文件夹"
+ },
+ "{n} captions have underscores; for a model reading sentences, write tag files with spaces": {
+  "other": "{n} 条标注含有下划线；对于读取句子的模型，请用空格写标签文件"
+ },
+ "this family is for pictures: its trainers pass the videos over": "此系列用于图片：其训练工具会跳过视频",
+ "it takes pictures only: the videos are left out of it": "仅支持图片：视频不包含在内",
+ "Pictures, tag-trained models": "图片：用标签训练的模型",
+ "Pictures, models reading sentences": "图片：读取句子的模型",
+ "Videos, Wan": "视频：Wan",
+ "Videos, LTX": "视频：LTX",
+ "Videos, HunyuanVideo": "视频：HunyuanVideo",
+ "Videos, another model": "视频：其他模型",
+ "its datasets: list goes in the job's config, under process": "将其 datasets: 列表放入任务配置的 process 下",
+ "A metadata.jsonl (Hugging Face image folder)": "metadata.jsonl（Hugging Face 图片文件夹格式）",
+ "a folder dataset read by Hugging Face datasets, diffusers' scripts and others": "Hugging Face datasets、diffusers 脚本等读取的文件夹数据集",
+ "{n} files have no caption file.": {
+  "other": "{n} 个文件没有标注文件。"
+ },
+ "Written into {folder}: {files}.": "已写入 {folder}：{files}。",
+ "Writes the files training tools read into this folder, beside its pictures and their caption files, and HANDOFF.md saying which is for which tool. Nothing is trained or sent anywhere.": "将训练工具读取的文件写入此文件夹（放在图片及其标注文件旁），并写入 HANDOFF.md 说明哪个文件对应哪个工具。不会进行任何训练，也不会发送到任何地方。",
+ "Hand off {folder} to a trainer": "将 {folder} 交给训练工具",
+ "Hand off to a trainer…": "交给训练工具…",
+ "Write the files training tools read into this folder.": "将训练工具读取的文件写入此文件夹。",
+ "Hand off to a trainer": "交给训练工具",
+ "Write the files training tools read beside the saved pictures and videos, and HANDOFF.md saying which is for which tool.": "将训练工具读取的文件写在已保存的图片和视频旁，并写入 HANDOFF.md 说明哪个文件对应哪个工具。",
+ "What the model is like: its size, its videos' frame counts and rate, and whether it reads tags or sentences.": "模型的特点：尺寸、视频的帧数与帧率，以及它读取标签还是句子。",
+ "Model family": "模型系列",
+ "Files for": "文件用于",
+ "ostris ai-toolkit": "ostris ai-toolkit",
+ "diffusion-pipe": "diffusion-pipe",
+ "kohya-ss sd-scripts": "kohya-ss sd-scripts",
+ "kohya-ss musubi-tuner": "kohya-ss musubi-tuner",
+ "SimpleTuner": "SimpleTuner",
+ "The side of the square whose area each picture is trained at. Empty: the family's.": "每张图片训练所用面积对应的正方形边长。留空则使用该系列的值。",
+ "Frame counts": "帧数",
+ "How many times each file is seen in a pass.": "每一轮中每个文件被使用的次数。",
+ "Repeats": "重复次数",
+ "Write the files training tools read into a saved folder, and HANDOFF.md.": "将训练工具读取的文件和 HANDOFF.md 写入已保存的文件夹。",
+ "Writes the files training tools read beside a saved folder: kohya-ss, musubi-tuner, diffusion-pipe, ai-toolkit, SimpleTuner.": "将训练工具读取的文件写在已保存的文件夹旁：kohya-ss、musubi-tuner、diffusion-pipe、ai-toolkit、SimpleTuner。",
+ "(the family's)": "（该系列的值）",
+ "it is not known to train this family": "尚不确定它能否训练该系列",
+ "it does not read {kinds} files: {n} are left out": {
+  "other": "它不读取 {kinds} 文件：已排除 {n} 个"
+ },
+ "it stops at an empty caption file: write something in it, or take it out": "遇到空的标注文件会停止：请写入内容，或将其移走",
+ "it shuffles tags by splitting at commas, so yours stay in order": "它按逗号拆分来打乱标签，因此你的标签会保持原来的顺序",
+ "it stops at a video without a caption file": "遇到没有标注文件的视频会停止",
+ "{n} files have no caption file: diffusion-pipe passes them over, musubi-tuner too if they are pictures, and the others train them with an empty caption": {
+  "other": "{n} 个文件没有标注文件：diffusion-pipe 会跳过它们，若是图片 musubi-tuner 也会跳过，其他工具则以空标注训练"
+ },
+ "{n} caption files are empty": {
+  "other": "{n} 个标注文件为空"
+ },
+ "{n} caption files are not UTF-8, and most trainers stop at such a file: save them again as UTF-8 first ({files})": {
+  "other": "{n} 个标注文件不是 UTF-8 编码，多数训练工具遇到这样的文件会停止：请先将其另存为 UTF-8（{files}）"
+ },
+ "{n} caption files are empty.": {
+  "other": "{n} 个标注文件为空。"
+ },
+ "{n} caption files are not UTF-8: HANDOFF.md names them.": {
+  "other": "{n} 个标注文件不是 UTF-8 编码：文件名见 HANDOFF.md。"
+ },
+ "it takes a video's frames as they are: give videos {fps} frames a second first, or add source_fps, the rate they have, to its file": "它按原样取视频的帧：请先把视频转为每秒 {fps} 帧，或在它的文件中加入 source_fps，即视频自身的帧率",
+ "it brings videos to the model's frame rate itself": "它会自行把视频转为模型的帧率",
+ "videos at {fps} frames a second": "视频为每秒 {fps} 帧",
+ "it spreads {frames} frames over the whole of each video, so a long one plays faster: cut videos short first": "它从每个视频的全长中均匀取 {frames} 帧，长视频会播放得更快：请先把视频剪短",
+ "it leaves out videos shorter than {frames} frames": "它会排除短于 {frames} 帧的视频",
+ "The tools a file is written for; each is small. None ticked: those known to train the family.": "为哪些工具写文件；每个文件都很小。都不勾选时，为已知能训练该系列的工具。",
+ "What videos are cut to, each rounded down to a count the family allows. Empty: the family's.": "视频截取的帧数，各自向下取整为该系列允许的帧数。留空则使用该系列的值。",
+ "How many tags at the start of each caption stay there where a tool shuffles tags: a word of your own before them, such as a style's name. ai-toolkit can keep none, so it shuffles only at 0.": "工具打乱标签时，每条标注开头有多少个标签保持原位：例如你加在标签前的词，如画风名称。ai-toolkit 无法保留，因此仅在为 0 时打乱。",
+ "First tags kept in place": "保持原位的开头标签数",
+ "(none: those known to train the family)": "（不选：已知能训练该系列的工具）",
+ "from an earlier hand-off, not renewed: {files}": "来自之前的移交，未更新：{files}",
+ "it shuffles the tags at every step, and so stops if started with --cache_text_encoder_outputs: leave that out, or write shuffle_caption = false in its file": "它每一步都会打乱标签，因此带 --cache_text_encoder_outputs 启动时会停止：请去掉该参数，或在其文件中写 shuffle_caption = false",
+ "nothing in this folder is for it: its file lists no picture or video": "此文件夹中没有适合它的内容：其文件未列出任何图片或视频",
+ "on Windows it runs in WSL 2, so the paths are as they are there: /mnt/c/…": "在 Windows 上它在 WSL 2 中运行，因此路径按那里的写法给出：/mnt/c/…",
+ "it reads subfolders too, so it would train what is in {folders}: move that out of the folder first": "它也会读取子文件夹，因此会训练 {folders} 中的内容：请先将其移出此文件夹",
+ "for SD 1.5 and SDXL it reads the first 75 tokens of a caption, about 20 tags, and {n} captions are longer: start it with --max_token_length 225": {
+  "other": "对于 SD 1.5 和 SDXL，它只读取标注的前 75 个词元（约 20 个标签），而有 {n} 条标注更长：启动时请加上 --max_token_length 225"
+ },
+ "for SD 1.5, hand the folder off again with the size 512: it was made at that": "对于 SD 1.5，请将尺寸设为 512 再次移交：该模型就是以此尺寸制作的",
+ "left out: {folders}, with only files of the same names as those listed, such as masks or a backup": "已排除：{folders}，其中只有与所列文件同名的文件，例如蒙版或备份",
+ "{n} captions have backslashes before parentheses, which a trainer reads as part of the tag: write the tag files with no escaping": {
+  "other": "{n} 条标注的括号前有反斜杠，训练工具会把它当作标签的一部分：请以不转义的方式写入标签文件"
+ },
+ "{n} captions have tags about the file, such as highres or commentary, which teach nothing of the picture: write the tag files with \"Only what the picture shows\" on": {
+  "other": "{n} 条标注含有关于文件的标签，例如 highres 或 commentary，它们与画面内容无关：请开启“只保留画面呈现的内容”再写入标签文件"
+ },
+ "dataset = {file} in the run's own config": "在运行配置中写 dataset = {file}",
+ "Nothing in the folder is for this model family: choose another, such as a video one for videos.": "文件夹中没有适合此模型系列的内容：请选择其他系列，例如视频请选视频系列。",
+ "{n} folders in it are left out: HANDOFF.md names them.": {
+  "other": "其中 {n} 个文件夹已排除：名称见 HANDOFF.md。"
+ },
+ "Pictures, tag-trained models: SDXL, Illustrious, NoobAI, Anima, SD 1.5": "图片，以标签训练的模型：SDXL、Illustrious、NoobAI、Anima、SD 1.5",
+ "Pictures, models reading sentences: FLUX.1, FLUX.2, Krea, Chroma, Qwen-Image, Z-Image, HiDream": "图片，读取句子的模型：FLUX.1、FLUX.2、Krea、Chroma、Qwen-Image、Z-Image、HiDream"
+}

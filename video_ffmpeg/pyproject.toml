@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]  # a PEP 639 licence string needs 77
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boorulab-video-ffmpeg"
+version = "1.0.0"
+description = "BooruLab: videos resized with FFmpeg, as the Save dialog resizes images."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "bi-toru-to" }]
+requires-python = ">=3.11"
+dependencies = ["boorulab"]
+
+[project.urls]
+Repository = "https://github.com/bi-toru-to/boorulab-extensions"
+Documentation = "https://github.com/bi-toru-to/boorulab-extensions/tree/main/video_ffmpeg"
+
+# How BooruLab finds it once installed: `pip install ./video_ffmpeg`.
+[project.entry-points."boorulab.extensions"]
+video_ffmpeg = "video_ffmpeg"
+
+[tool.setuptools]
+packages = ["video_ffmpeg"]
+
+[tool.setuptools.package-data]
+video_ffmpeg = ["locales/*.json"]

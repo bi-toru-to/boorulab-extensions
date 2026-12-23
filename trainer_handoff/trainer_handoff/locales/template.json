@@ -1,0 +1,142 @@
+{
+ "@about": "Every text this extension shows, in English: the keys of its language files. Made by `boorulab locale update --extension`; not edited by hand.",
+ "files for {trainers}, for {family}": {},
+ "a trainer reads each file's caption: turn on tag files for this save": {},
+ "the folder {folder} is not there": {},
+ "(none: those known to train the family)": {},
+ "(the family's)": {},
+ "Pictures, tag-trained models": {},
+ "Pictures, models reading sentences": {},
+ "Videos, Wan": {},
+ "Videos, LTX": {},
+ "Videos, HunyuanVideo": {},
+ "Videos, another model": {},
+ "from an earlier hand-off, not renewed: {files}": {},
+ "it shuffles the tags at every step, and so stops if started with --cache_text_encoder_outputs: leave that out, or write shuffle_caption = false in its file": {},
+ "size: {px} pixels square, or the same area in other shapes": {},
+ "{n} pictures": {
+  "plural": true,
+  "one": "{n} picture"
+ },
+ "{n} videos": {
+  "plural": true,
+  "one": "{n} video"
+ },
+ "Made by BooruLab. Each picture or video here has a caption file of the same name; the files below point a trainer at them.": {},
+ "it is not known to train this family": {},
+ "nothing in this folder is for it: its file lists no picture or video": {},
+ "on Windows it runs in WSL 2, so the paths are as they are there: /mnt/c/…": {},
+ "it takes pictures only: the videos are left out of it": {},
+ "it does not read {kinds} files: {n} are left out": {
+  "plural": true,
+  "one": "it does not read {kinds} files: {n} is left out"
+ },
+ "it reads subfolders too, and would train {n} files twice, full size and resized: move one of the two out of the folder first": {
+  "plural": true,
+  "one": "it reads subfolders too, and would train {n} file twice, full size and resized: move one of the two out of the folder first"
+ },
+ "it reads subfolders too, so it would train what is in {folders}: move that out of the folder first": {},
+ "it stops at an empty caption file: write something in it, or take it out": {},
+ "it shuffles tags by splitting at commas, so yours stay in order": {},
+ "for SD 1.5 and SDXL it reads the first 75 tokens of a caption, about 20 tags, and {n} captions are longer: start it with --max_token_length 225": {
+  "plural": true,
+  "one": "for SD 1.5 and SDXL it reads the first 75 tokens of a caption, about 20 tags, and {n} caption is longer: start it with --max_token_length 225"
+ },
+ "it stops at a video without a caption file": {},
+ "for SD 1.5, hand the folder off again with the size 512: it was made at that": {},
+ "videos cut to {frames} frames": {},
+ "captions: booru tags work as they are": {},
+ "captions: its text encoder reads sentences; tags work too, but sentences describe better": {},
+ "known to train it: {trainers}": {},
+ "{n} files have no caption file: diffusion-pipe passes them over, musubi-tuner too if they are pictures, and the others train them with an empty caption": {
+  "plural": true,
+  "one": "{n} file has no caption file: diffusion-pipe passes it over, musubi-tuner too if it is a picture, and the others train it with an empty caption"
+ },
+ "{n} caption files are empty": {
+  "plural": true,
+  "one": "{n} caption file is empty"
+ },
+ "{n} caption files are not UTF-8, and most trainers stop at such a file: save them again as UTF-8 first ({files})": {
+  "plural": true,
+  "one": "{n} caption file is not UTF-8, and most trainers stop at such a file: save it again as UTF-8 first ({files})"
+ },
+ "{n} files have no resized copy, so the full-size files are listed, not the resized ones": {
+  "plural": true,
+  "one": "{n} file has no resized copy, so the full-size files are listed, not the resized ones"
+ },
+ "{n} files are left out, so that none is trained twice: they are there only in the size not listed, full or resized": {
+  "plural": true,
+  "one": "{n} file is left out, so that none is trained twice: it is there only in the size not listed, full or resized"
+ },
+ "left out: {folders}, with only files of the same names as those listed, such as masks or a backup": {},
+ "{n} captions have backslashes before parentheses, which a trainer reads as part of the tag: write the tag files with no escaping": {
+  "plural": true,
+  "one": "{n} caption has backslashes before parentheses, which a trainer reads as part of the tag: write the tag files with no escaping"
+ },
+ "{n} captions have tags about the file, such as highres or commentary, which teach nothing of the picture: write the tag files with \"Only what the picture shows\" on": {
+  "plural": true,
+  "one": "{n} caption has tags about the file, such as highres or commentary, which teach nothing of the picture: write the tag files with \"Only what the picture shows\" on"
+ },
+ "{n} captions have underscores; for a model reading sentences, write tag files with spaces": {
+  "plural": true,
+  "one": "{n} caption has underscores; for a model reading sentences, write tag files with spaces"
+ },
+ "this family is for pictures: its trainers pass the videos over": {},
+ "it takes a video's frames as they are: give videos {fps} frames a second first, or add source_fps, the rate they have, to its file": {},
+ "it brings videos to the model's frame rate itself": {},
+ "videos at {fps} frames a second": {},
+ "Hand-off to a trainer": {},
+ "Files": {},
+ "The model family": {},
+ "In the folder": {},
+ "it spreads {frames} frames over the whole of each video, so a long one plays faster: cut videos short first": {},
+ "it leaves out videos shorter than {frames} frames": {},
+ "dataset = {file} in the run's own config": {},
+ "its datasets: list goes in the job's config, under process": {},
+ "A metadata.jsonl (Hugging Face image folder)": {},
+ "a folder dataset read by Hugging Face datasets, diffusers' scripts and others": {},
+ "Nothing in the folder is for this model family: choose another, such as a video one for videos.": {},
+ "{n} folders in it are left out: HANDOFF.md names them.": {
+  "plural": true,
+  "one": "{n} folder in it is left out: HANDOFF.md names it."
+ },
+ "{n} files have no caption file.": {
+  "plural": true,
+  "one": "{n} file has no caption file."
+ },
+ "{n} caption files are empty.": {
+  "plural": true,
+  "one": "{n} caption file is empty."
+ },
+ "{n} caption files are not UTF-8: HANDOFF.md names them.": {
+  "plural": true,
+  "one": "{n} caption file is not UTF-8: HANDOFF.md names it."
+ },
+ "Written into {folder}: {files}.": {},
+ "Writes the files training tools read into this folder, beside its pictures and their caption files, and HANDOFF.md saying which is for which tool. Nothing is trained or sent anywhere.": {},
+ "Hand off {folder} to a trainer": {},
+ "Hand off to a trainer…": {},
+ "Write the files training tools read into this folder.": {},
+ "Hand off to a trainer": {},
+ "Write the files training tools read beside the saved pictures and videos, and HANDOFF.md saying which is for which tool.": {},
+ "What the model is like: its size, its videos' frame counts and rate, and whether it reads tags or sentences.": {},
+ "Model family": {},
+ "Pictures, tag-trained models: SDXL, Illustrious, NoobAI, Anima, SD 1.5": {},
+ "Pictures, models reading sentences: FLUX.1, FLUX.2, Krea, Chroma, Qwen-Image, Z-Image, HiDream": {},
+ "The tools a file is written for; each is small. None ticked: those known to train the family.": {},
+ "Files for": {},
+ "ostris ai-toolkit": {},
+ "diffusion-pipe": {},
+ "kohya-ss sd-scripts": {},
+ "kohya-ss musubi-tuner": {},
+ "SimpleTuner": {},
+ "The side of the square whose area each picture is trained at. Empty: the family's.": {},
+ "What videos are cut to, each rounded down to a count the family allows. Empty: the family's.": {},
+ "Frame counts": {},
+ "How many tags at the start of each caption stay there where a tool shuffles tags: a word of your own before them, such as a style's name. ai-toolkit can keep none, so it shuffles only at 0.": {},
+ "First tags kept in place": {},
+ "How many times each file is seen in a pass.": {},
+ "Repeats": {},
+ "Write the files training tools read into a saved folder, and HANDOFF.md.": {},
+ "Writes the files training tools read beside a saved folder: kohya-ss, musubi-tuner, diffusion-pipe, ai-toolkit, SimpleTuner.": {}
+}

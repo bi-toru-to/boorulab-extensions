@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]  # a PEP 639 licence string needs 77
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boorulab-export-as"
+version = "1.0.0"
+description = "Export BooruLab posts, or a whole database, as an SQLite file or another format."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "bi-toru-to" }]
+requires-python = ">=3.11"
+dependencies = ["boorulab"]
+
+[project.urls]
+Repository = "https://github.com/bi-toru-to/boorulab-extensions"
+Documentation = "https://github.com/bi-toru-to/boorulab-extensions/tree/main/export_as"
+
+# How BooruLab finds it once installed: `pip install ./export_as`.
+[project.entry-points."boorulab.extensions"]
+export_as = "export_as"
+
+[tool.setuptools]
+packages = ["export_as"]
+
+[tool.setuptools.package-data]
+export_as = ["locales/*.json", "web/*.js"]

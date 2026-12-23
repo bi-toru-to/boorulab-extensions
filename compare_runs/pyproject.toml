@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]  # a PEP 639 licence string needs 77
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boorulab-compare-runs"
+version = "1.0.0"
+description = "Compare a BooruLab collection's runs: what each chose and saved, and what two differ by."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "bi-toru-to" }]
+requires-python = ">=3.11"
+dependencies = ["boorulab"]
+
+[project.urls]
+Repository = "https://github.com/bi-toru-to/boorulab-extensions"
+Documentation = "https://github.com/bi-toru-to/boorulab-extensions/tree/main/compare_runs"
+
+# How BooruLab finds it once installed: `pip install ./compare_runs`.
+[project.entry-points."boorulab.extensions"]
+compare_runs = "compare_runs"
+
+[tool.setuptools]
+packages = ["compare_runs"]
+
+[tool.setuptools.package-data]
+compare_runs = ["locales/*.json", "web/*.js"]

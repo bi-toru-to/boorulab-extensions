@@ -1,0 +1,37 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "no posts are in that part": "该部分没有帖子",
+ "{folder} has {n} runs; there is no run {number}": {
+  "other": "{folder} 有 {n} 次运行；没有第 {number} 次运行"
+ },
+ "Chosen only by run {b}": "仅第 {b} 次运行选中",
+ "Chosen only by run {a}": "仅第 {a} 次运行选中",
+ "Chosen by both": "两次都选中",
+ "Landed in run {b} after not landing in run {a}": "第 {a} 次未存入、第 {b} 次存入",
+ "Landed in neither": "两次都未存入",
+ "[runs] Run": "运行",
+ "Started": "开始时间",
+ "Chose": "选中",
+ "Missing from the site": "站点上缺失",
+ "Run {number}, {when}": "第 {number} 次运行（{when}）",
+ "Runs into {folder}": "存入 {folder} 的运行",
+ "Each time a save into this folder chose posts. A run that found nothing new left no record.": "每次保存到此文件夹并选中帖子，就记录一次运行。没有找到新内容的运行不会留下记录。",
+ "Only one run so far: comparing needs two. The next save into this folder that finds posts adds one.": "目前只有一次运行：比较需要两次。下次保存到此文件夹并找到帖子时会再增加一次。",
+ "Earlier run": "较早的运行",
+ "Later run": "较晚的运行",
+ "Comparing…": "正在比较…",
+ "Put these posts in a post list and search it in the Workbench.": "把这些帖子放进帖子列表，并在工作台中搜索它。",
+ "Search them": "搜索它们",
+ "Compare runs…": "比较运行…",
+ "Every run into this folder, and what two of them differ by.": "存入此文件夹的每次运行，以及其中两次的差异。",
+ "What two runs into a folder differ by: how many posts only the earlier chose, only the later, both; recovered (landed the second time, not the first), and still missing (landed in neither).": "存入某文件夹的两次运行有何不同：仅较早一次、仅较晚一次、两次都选中的帖子数；已补回的（第二次存入、第一次没有）和仍缺失的（两次都未存入）。",
+ "Put one part of a comparison of two runs in a post list, so a search can name it: list:name, -list:name.": "把两次运行比较结果中的一部分放进帖子列表，以便在搜索中引用：list:name、-list:name。",
+ "Every run into one folder of a ledger, oldest first: when it started, the posts it chose, and how many were saved, already there, failed, missing, never landed.": "记录中某一文件夹的每次运行（从早到晚）：开始时间、选中的帖子，以及已保存、已存在、失败、缺失、从未存入的数量。",
+ "Compare runs": "比较运行",
+ "In History, each folder's runs side by side: what each chose and saved, and what two of them differ by.": "在历史中并排查看每个文件夹的各次运行：每次选中并保存了什么，以及其中两次的差异。"
+}

@@ -1,0 +1,15 @@
+{
+ "@meta": {
+  "name": "日本語",
+  "english": "Japanese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "{algorithm} of each saved file, into {file}": "保存した各ファイルの {algorithm} を {file} に",
+ "Checksum file": "チェックサムファイル",
+ "Write a checksum of every saved file into the folder, as sha256sum does.": "保存した各ファイルのチェックサムを、sha256sum と同じ形式でフォルダーに書き込みます。",
+ "The hash: sha256 unless a tool wants another.": "ハッシュの種類。ほかを求めるツールがなければ sha256。",
+ "Hash": "ハッシュ",
+ "The file written into the save's folder.": "保存先フォルダーに書き込むファイル。",
+ "A save step: a checksum of every file saved.": "保存のステップ：保存した各ファイルのチェックサム。"
+}

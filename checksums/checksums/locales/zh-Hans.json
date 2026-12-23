@@ -1,0 +1,15 @@
+{
+ "@meta": {
+  "name": "简体中文",
+  "english": "Simplified Chinese",
+  "dir": "ltr",
+  "machine": true
+ },
+ "{algorithm} of each saved file, into {file}": "每个已保存文件的 {algorithm}，写入 {file}",
+ "Checksum file": "校验和文件",
+ "Write a checksum of every saved file into the folder, as sha256sum does.": "按 sha256sum 的格式，把每个已保存文件的校验和写入文件夹。",
+ "The hash: sha256 unless a tool wants another.": "哈希算法：除非工具需要别的，否则用 sha256。",
+ "Hash": "哈希",
+ "The file written into the save's folder.": "写入保存文件夹的文件。",
+ "A save step: a checksum of every file saved.": "保存步骤：每个已保存文件的校验和。"
+}
